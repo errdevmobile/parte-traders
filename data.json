@@ -1,72 +1,77 @@
 {
- "edition": "Lunes 30 nov 2026 · 7:00",
- "editionDate": "2026-11-30",
+ "edition": "Martes 1 dic 2026 · 7:00",
+ "editionDate": "2026-12-01",
  "draft": "",
  "mood": {
   "light": "a",
-  "title": "Primer lunes tras las urnas",
-  "text": "El resultado electoral despeja parte de la incertidumbre política, pero la primera sesión puede ser movida, sobre todo en banca y energía. Mejor ver cómo abre el mercado antes de mover ficha."
+  "title": "Urnas digeridas, chips a examen",
+  "text": "El IBEX recibió el resultado electoral sin sobresaltos y ahora espera a ver cómo se forma Gobierno. Esta noche Marvell y CrowdStrike ponen a prueba el rebote de la IA."
  },
  "meme": {
-  "top": "Yo el domingo: «mañana no toco nada»",
-  "bottom": "Yo el lunes a las 9:00: mirando la banca",
+  "top": "La banca a las 9:00: «¡fiesta!»",
+  "bottom": "La banca a las 17:30: «bueno, ya veremos»",
   "tag": "meme del día",
   "mood": "a"
  },
  "meme2": {
-  "top": "Semana de resultados de IA",
-  "bottom": "El rebote tiene que aprobar el examen",
+  "top": "Resultados de chips esta noche",
+  "bottom": "Palomitas listas, órdenes no",
   "tag": "sabiduría ancestral",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.386,6",
-   "c": 1.72
+   "v": "19.394,1",
+   "c": 0.04
   },
   {
    "n": "DAX",
-   "v": "25.441,2",
-   "c": 0.9
+   "v": "25.373,7",
+   "c": -0.27
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.089,2",
-   "c": 1.24
+   "v": "6.102",
+   "c": 0.21
+  },
+  {
+   "n": "CAC 40",
+   "v": "8.150,1",
+   "c": -0.07
   },
   {
    "n": "S&P 500",
-   "v": "7.297,5",
-   "c": 1.6
+   "v": "7.344,7",
+   "c": 0.65
   },
   {
    "n": "Nasdaq",
-   "v": "24.129,5",
-   "c": 2.31
+   "v": "24.479,2",
+   "c": 1.45
   },
   {
    "n": "Dow Jones",
-   "v": "50.774,9",
-   "c": 1.18
+   "v": "50.823,7",
+   "c": 0.1
   }
  ],
- "ticksNote": "Cierres del viernes 27 (Wall Street, sesión corta). CAC 40 y futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del lunes 30. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Elecciones generales:</b> según el escrutinio provisional, el PP es la fuerza más votada, con alrededor de 135 escaños, y suma mayoría absoluta (176) con los 50 de Vox. El PSOE queda segundo. Faltan el escrutinio definitivo y el voto desde el extranjero.",
-  "<b>Qué mirar hoy en el IBEX:</b> tras unas elecciones suelen reaccionar la banca (impuesto a la banca), las energéticas (gravámenes), las eléctricas (regulación) y la construcción (inversión pública).",
-  "<b>Semana de rebote:</b> el viernes el IBEX subió un 1,72 % hasta 19.386,6 (+2,7 % en la semana) y el S&P 500 un 1,6 %, con su mejor semana desde abril de 2025.",
-  "<b>Hoy, Cyber Monday</b> en EE. UU., tras el Black Friday.",
-  "<b>Resultados de la semana:</b> Marvell, Okta, MongoDB y NetApp (martes), Inditex, Salesforce y Snowflake (miércoles) y Dollar General (jueves)."
+  "<b>Elecciones, resultado corregido:</b> con el 99,99 % escrutado (Ministerio del Interior), el PP gana con 132 escaños (32,5 %), el PSOE obtiene 116 y Vox 52. PP y Vox suman 184, por encima de la mayoría absoluta (176). El parte del lunes usaba cifras provisionales.",
+  "<b>Próximos pasos:</b> constitución de las nuevas Cortes, ronda de consultas del Rey y debate de investidura.",
+  "<b>El IBEX, plano tras las urnas:</b> abrió con subidas de más del 1 %, empujado por la banca, y cerró con +0,04 % en 19.394,1. Europa, mixta.",
+  "<b>Wall Street sigue rebotando:</b> el Nasdaq sube un 1,45 % por los chips (Broadcom +4,7 %) y Alphabet (+7,35 %); el S&P 500 sube un 0,65 %.",
+  "<b>Hoy, tras el cierre:</b> resultados de Marvell, CrowdStrike, Okta, MongoDB y NetApp. Mañana, Inditex antes de abrir y Salesforce por la noche."
  ],
- "quote": "Tras un acontecimiento esperado, la primera reacción del mercado no siempre es la definitiva.",
+ "quote": "El mercado descuenta expectativas; los hechos llegan después.",
  "stocks": [
   {
    "n": "Marvell",
    "m": "us",
    "c": "US",
    "earn": "2026-12-01",
-   "tag": "Resultados mar ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -76,11 +81,25 @@
    "quip": "Primero los números, luego la apuesta."
   },
   {
+   "n": "CrowdStrike",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-01",
+   "tag": "Resultados hoy ≈22:00",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Confirmó que presenta hoy tras el cierre de Wall Street. Ciberseguridad: el mercado mirará los ingresos recurrentes (ARR) y la previsión, en una semana en que también presenta Okta.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 1 dic · ≈22:00",
+   "quip": "Hoy el examen lo pasa el guardián."
+  },
+  {
    "n": "Okta",
    "m": "us",
    "c": "US",
    "earn": "2026-12-01",
-   "tag": "Resultados mar ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -94,7 +113,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-01",
-   "tag": "Resultados mar ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -108,7 +127,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-01",
-   "tag": "Resultados mar ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -174,69 +193,56 @@
    "quip": "Primero los números, luego la apuesta."
   },
   {
-   "n": "Banco Santander",
+   "n": "CaixaBank",
    "m": "es",
    "c": "ES",
-   "tag": "Reacción a las elecciones",
+   "tag": "Banca tras el 29N",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Lideró las subidas del IBEX el viernes junto a ArcelorMittal. La banca es de los sectores más sensibles a la política fiscal (impuesto a la banca): hoy se verá cómo reacciona al resultado electoral.",
-   "lvl": "Ver la apertura",
-   "ev": "Elecciones 29 nov",
-   "quip": "Primera sesión tras las urnas."
+   "why": "La banca tiró del IBEX en la apertura del lunes (+1,3 %) por las expectativas de cambios fiscales, pero el índice terminó plano. Hasta que haya Gobierno, las promesas no son medidas.",
+   "lvl": "Esperar a que se concreten las medidas",
+   "ev": "Negociación de Gobierno",
+   "quip": "Los bancos ya votaron; ahora toca esperar el BOE."
   },
   {
-   "n": "Iberdrola",
+   "n": "ACS",
    "m": "es",
    "c": "ES",
-   "tag": "Utilities y regulación",
+   "tag": "Construcción e inversión",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Las eléctricas dependen mucho de la regulación, así que suelen moverse tras unas elecciones. Esperar a la primera sesión antes de decidir.",
+   "why": "Construcción e infraestructuras dependen de la inversión pública y de la regulación del próximo Gobierno. Valor a vigilar mientras se negocia.",
    "lvl": "—",
-   "ev": "Elecciones 29 nov",
-   "quip": "La luz también vota."
+   "ev": "Negociación de Gobierno",
+   "quip": "Primero los cimientos políticos."
   },
   {
-   "n": "Repsol",
-   "m": "es",
-   "c": "ES",
-   "tag": "Energía y gravámenes",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Las energéticas son sensibles a los gravámenes extraordinarios y a la política energética del próximo Gobierno. Hoy, primera reacción.",
-   "lvl": "—",
-   "ev": "Elecciones 29 nov · Brent",
-   "quip": "Barril y urnas, mala mezcla para adivinar."
-  },
-  {
-   "n": "Nvidia",
+   "n": "Broadcom",
    "m": "us",
    "c": "US",
-   "tag": "Lidera el rebote",
+   "tag": "Sube un 4,7 %",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Los chips y la IA encabezaron el rebote del viernes: el S&P 500 cerró su mejor semana desde abril de 2025. Marvell, el martes, pondrá a prueba ese rebote.",
+   "why": "Lideró a los chips el lunes (+4,7 %) y presenta resultados el 9 de diciembre. Ojo a cómo reaccione a Marvell esta noche.",
    "lvl": "—",
-   "ev": "Marvell 1 dic",
-   "quip": "Rebote de lunes a viernes: ¿y ahora?"
+   "ev": "Resultados 9 dic",
+   "quip": "El examen de Marvell también puntúa para Broadcom."
   },
   {
-   "n": "Amazon",
+   "n": "Alphabet",
    "m": "us",
    "c": "US",
-   "tag": "Cyber Monday",
+   "tag": "Sube un 7,4 %",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Hoy es el Cyber Monday, el gran día de las compras online tras el Black Friday. Las primeras cifras de ventas pueden mover al comercio electrónico.",
-   "lvl": "—",
-   "ev": "Cyber Monday hoy",
-   "quip": "Carrito de la compra, versión bolsa."
+   "why": "Encabezó las subidas de las grandes tecnológicas el lunes (+7,35 %), en el segundo día seguido de rebote de la IA.",
+   "lvl": "Mantener la subida",
+   "ev": "—",
+   "quip": "Buscando máximos (y no solo en el buscador)."
   }
  ],
  "events": [
@@ -323,6 +329,14 @@
   {
    "d": "2026-12-01",
    "h": "≈22:00",
+   "n": "CrowdStrike",
+   "c": "US",
+   "s": "Ciberseguridad",
+   "hot": true
+  },
+  {
+   "d": "2026-12-01",
+   "h": "≈22:00",
    "n": "Okta",
    "c": "US",
    "s": "Ciberseguridad (identidad)"
@@ -372,6 +386,6 @@
    "s": "Tiendas de bajo coste"
   }
  ],
- "earningsNote": "Hora de España. «Antes de abrir» = antes de las 9:00 en España o de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. CrowdStrike aún no ha confirmado fecha; Broadcom presenta el 9 de diciembre. Bandera y siglas: país de la sede.",
- "stocksNote": "Primero, todas las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy, sobre todo los sectores más sensibles al resultado electoral. Sin precios: no hay dato fiable a esta hora."
+ "earningsNote": "Hora de España. «Antes de abrir» = antes de las 9:00 en España o de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Broadcom presenta el 9 de diciembre. Bandera y siglas: país de la sede.",
+ "stocksNote": "Primero, todas las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
