@@ -1,151 +1,71 @@
 {
- "edition": "Martes 1 dic 2026 · 7:00",
- "editionDate": "2026-12-01",
+ "edition": "Miércoles 2 dic 2026 · 7:00",
+ "editionDate": "2026-12-02",
  "draft": "",
  "mood": {
   "light": "a",
-  "title": "Urnas digeridas, chips a examen",
-  "text": "El IBEX recibió el resultado electoral sin sobresaltos y ahora espera a ver cómo se forma Gobierno. Esta noche Marvell y CrowdStrike ponen a prueba el rebote de la IA."
+  "title": "Buenas cifras, malas reacciones",
+  "text": "La IA sigue rebotando, pero anoche el mercado castigó a Marvell, Okta y MongoDB pese a batir previsiones. Hoy Inditex y Salesforce marcan el día, con el petróleo disparado de fondo."
  },
  "meme": {
-  "top": "La banca a las 9:00: «¡fiesta!»",
-  "bottom": "La banca a las 17:30: «bueno, ya veremos»",
+  "top": "Empresa: «trimestre récord»",
+  "bottom": "La acción: −5 % fuera de hora",
   "tag": "meme del día",
   "mood": "a"
  },
  "meme2": {
-  "top": "Resultados de chips esta noche",
-  "bottom": "Palomitas listas, órdenes no",
+  "top": "Inditex por la mañana, Salesforce por la noche",
+  "bottom": "Hoy no hace falta inventarse operaciones",
   "tag": "sabiduría ancestral",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.394,1",
-   "c": 0.04
-  },
-  {
-   "n": "DAX",
-   "v": "25.373,7",
-   "c": -0.27
+   "v": "19.469,3",
+   "c": 0.39
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.102",
-   "c": 0.21
-  },
-  {
-   "n": "CAC 40",
-   "v": "8.150,1",
-   "c": -0.07
+   "v": "6.137,4",
+   "c": 0.48
   },
   {
    "n": "S&P 500",
-   "v": "7.344,7",
-   "c": 0.65
+   "v": "7.404,2",
+   "c": 0.81
   },
   {
    "n": "Nasdaq",
-   "v": "24.479,2",
-   "c": 1.45
+   "v": "24.800,1",
+   "c": 1.31
   },
   {
    "n": "Dow Jones",
-   "v": "50.823,7",
-   "c": 0.1
+   "v": "50.935,3",
+   "c": 0.22
   }
  ],
- "ticksNote": "Cierres del lunes 30. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del martes 1. DAX y CAC: sin cierre fiable. Esta madrugada, el futuro del S&P 500 cede un 0,27 % y el del Nasdaq 100 un 0,81 %.",
  "today": [
-  "<b>Elecciones, resultado corregido:</b> con el 99,99 % escrutado (Ministerio del Interior), el PP gana con 132 escaños (32,5 %), el PSOE obtiene 116 y Vox 52. PP y Vox suman 184, por encima de la mayoría absoluta (176). El parte del lunes usaba cifras provisionales.",
-  "<b>Próximos pasos:</b> constitución de las nuevas Cortes, ronda de consultas del Rey y debate de investidura.",
-  "<b>El IBEX, plano tras las urnas:</b> abrió con subidas de más del 1 %, empujado por la banca, y cerró con +0,04 % en 19.394,1. Europa, mixta.",
-  "<b>Wall Street sigue rebotando:</b> el Nasdaq sube un 1,45 % por los chips (Broadcom +4,7 %) y Alphabet (+7,35 %); el S&P 500 sube un 0,65 %.",
-  "<b>Hoy, tras el cierre:</b> resultados de Marvell, CrowdStrike, Okta, MongoDB y NetApp. Mañana, Inditex antes de abrir y Salesforce por la noche."
+  "<b>Inditex presenta hoy</b> sus nueve meses (febrero-octubre), con conferencia a las 9:00. Esta noche, Salesforce y Snowflake.",
+  "<b>Resultados de anoche:</b> Marvell (ingresos récord, +52 %), Okta y MongoDB batieron previsiones, pero las tres caen fuera de hora, entre un 5 % y un 8 %. CrowdStrike y NetApp, reacción por confirmar.",
+  "<b>Wall Street sigue al alza:</b> el S&P 500 sube un 0,81 %, el Nasdaq un 1,31 % y el Dow un 0,22 % (seis sesiones seguidas). Esta madrugada, futuros a la baja.",
+  "<b>IBEX +0,39 % hasta 19.469,3</b>, pendiente de la formación de Gobierno. La inflación de la zona euro baja al 3,7 % en noviembre, más de lo esperado.",
+  "<b>Petróleo a 95 $</b> (+4,6 %) por la tensión en Oriente Próximo."
  ],
- "quote": "El mercado descuenta expectativas; los hechos llegan después.",
+ "quote": "Batir previsiones no basta cuando el mercado ya cuenta con ello.",
  "stocks": [
-  {
-   "n": "Marvell",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-01",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Primera gran prueba de los chips de IA tras la montaña rusa de noviembre: cotiza muy por debajo de sus máximos aunque las previsiones de beneficio siguen subiendo.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 1 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "CrowdStrike",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-01",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Confirmó que presenta hoy tras el cierre de Wall Street. Ciberseguridad: el mercado mirará los ingresos recurrentes (ARR) y la previsión, en una semana en que también presenta Okta.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 1 dic · ≈22:00",
-   "quip": "Hoy el examen lo pasa el guardián."
-  },
-  {
-   "n": "Okta",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-01",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Ciberseguridad: el mercado mirará sobre todo los ingresos recurrentes y la previsión del próximo trimestre.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 1 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "MongoDB",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-01",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Software de bases de datos; el sector llega castigado tras Workday y Autodesk.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 1 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "NetApp",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-01",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Almacenamiento, uno de los subsectores que más rebotó el viernes con la IA.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 1 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
   {
    "n": "Inditex",
    "m": "es",
    "c": "ES",
    "earn": "2026-12-02",
-   "tag": "Resultados mié antes de abrir",
+   "tag": "Resultados hoy antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Presenta sus nueve meses el miércoles antes de la apertura, justo tras el Black Friday y en plena campaña de Navidad.",
+   "why": "Publica hoy sus nueve meses (1 de febrero a 31 de octubre) y da una conferencia a las 9:00. El mercado mira si supera los 30.000 M€ de ventas y cómo arranca la campaña de Navidad.",
    "lvl": "Reacción a los resultados",
    "ev": "Resultados 2 dic · antes de abrir",
    "quip": "Primero los números, luego la apuesta."
@@ -155,7 +75,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-02",
-   "tag": "Resultados mié ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -169,7 +89,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-02",
-   "tag": "Resultados mié ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -193,56 +113,56 @@
    "quip": "Primero los números, luego la apuesta."
   },
   {
-   "n": "CaixaBank",
-   "m": "es",
-   "c": "ES",
-   "tag": "Banca tras el 29N",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "La banca tiró del IBEX en la apertura del lunes (+1,3 %) por las expectativas de cambios fiscales, pero el índice terminó plano. Hasta que haya Gobierno, las promesas no son medidas.",
-   "lvl": "Esperar a que se concreten las medidas",
-   "ev": "Negociación de Gobierno",
-   "quip": "Los bancos ya votaron; ahora toca esperar el BOE."
-  },
-  {
-   "n": "ACS",
-   "m": "es",
-   "c": "ES",
-   "tag": "Construcción e inversión",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Construcción e infraestructuras dependen de la inversión pública y de la regulación del próximo Gobierno. Valor a vigilar mientras se negocia.",
-   "lvl": "—",
-   "ev": "Negociación de Gobierno",
-   "quip": "Primero los cimientos políticos."
-  },
-  {
-   "n": "Broadcom",
+   "n": "Marvell",
    "m": "us",
    "c": "US",
-   "tag": "Sube un 4,7 %",
+   "tag": "−5 % pese al récord",
    "p": "—",
-   "v15": "wait",
+   "v15": "no",
    "v1m": "wait",
-   "why": "Lideró a los chips el lunes (+4,7 %) y presenta resultados el 9 de diciembre. Ojo a cómo reaccione a Marvell esta noche.",
-   "lvl": "—",
-   "ev": "Resultados 9 dic",
-   "quip": "El examen de Marvell también puntúa para Broadcom."
-  },
-  {
-   "n": "Alphabet",
-   "m": "us",
-   "c": "US",
-   "tag": "Sube un 7,4 %",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Encabezó las subidas de las grandes tecnológicas el lunes (+7,35 %), en el segundo día seguido de rebote de la IA.",
-   "lvl": "Mantener la subida",
+   "why": "Ingresos récord (+52 %) y buena previsión, pero cae cerca de un 5 % fuera de hora por la dilución que supondría la compra de Lumentum. Había subido un 6 % en la sesión.",
+   "lvl": "Esperar a ver suelo",
    "ev": "—",
-   "quip": "Buscando máximos (y no solo en el buscador)."
+   "quip": "Récord en la cuenta, dudas en la compra."
+  },
+  {
+   "n": "Okta",
+   "m": "us",
+   "c": "US",
+   "tag": "−8 % fuera de hora",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Batió en el trimestre, pero su previsión de beneficio para el cuarto trimestre decepcionó. Otro aviso para el software antes de Salesforce esta noche.",
+   "lvl": "Esperar a ver suelo",
+   "ev": "Salesforce hoy",
+   "quip": "La identidad está clara; la previsión, no."
+  },
+  {
+   "n": "Repsol",
+   "m": "es",
+   "c": "ES",
+   "tag": "Petróleo a 95 $",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "El crudo subió un 4,6 % el martes, hasta los 95 $, por la tensión en Oriente Próximo. Las petroleras se benefician del precio, pero con volatilidad muy alta.",
+   "lvl": "—",
+   "ev": "Brent",
+   "quip": "El barril manda."
+  },
+  {
+   "n": "IAG",
+   "m": "es",
+   "c": "ES",
+   "tag": "Ojo al combustible",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Con el petróleo en 95 $, las aerolíneas son de las más expuestas a la subida del combustible.",
+   "lvl": "—",
+   "ev": "Brent",
+   "quip": "El queroseno no entiende de puentes de diciembre."
   }
  ],
  "events": [
@@ -323,7 +243,7 @@
    "h": "≈22:00",
    "n": "Marvell",
    "c": "US",
-   "s": "Chips para centros de datos e IA",
+   "s": "Ingresos récord de 3.160 M$ (+52 %), BPA 1,11 $ vs 1,09 $ y previsión de 3.900 M$ · −5 % fuera de hora (dudas por la compra de Lumentum)",
    "hot": true
   },
   {
@@ -331,7 +251,7 @@
    "h": "≈22:00",
    "n": "CrowdStrike",
    "c": "US",
-   "s": "Ciberseguridad",
+   "s": "Publicado tras el cierre · reacción por confirmar",
    "hot": true
   },
   {
@@ -339,28 +259,28 @@
    "h": "≈22:00",
    "n": "Okta",
    "c": "US",
-   "s": "Ciberseguridad (identidad)"
+   "s": "BPA 1,04 $ vs 0,93 $, pero previsión floja para el 4.º trimestre · −8 % fuera de hora"
   },
   {
    "d": "2026-12-01",
    "h": "≈22:00",
    "n": "MongoDB",
    "c": "US",
-   "s": "Bases de datos"
+   "s": "BPA 1,68 $ vs 1,61 $, ingresos 781,7 M$ y sube previsión · ≈ −7 % fuera de hora"
   },
   {
    "d": "2026-12-01",
    "h": "≈22:00",
    "n": "NetApp",
    "c": "US",
-   "s": "Almacenamiento de datos"
+   "s": "Publicado tras el cierre · reacción por confirmar"
   },
   {
    "d": "2026-12-02",
    "h": "antes de abrir",
    "n": "Inditex",
    "c": "ES",
-   "s": "Nueve meses del ejercicio",
+   "s": "Nueve meses del ejercicio · publica hoy; conferencia a las 9:00",
    "hot": true
   },
   {
@@ -387,5 +307,5 @@
   }
  ],
  "earningsNote": "Hora de España. «Antes de abrir» = antes de las 9:00 en España o de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Broadcom presenta el 9 de diciembre. Bandera y siglas: país de la sede.",
- "stocksNote": "Primero, todas las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "stocksNote": "Primero, las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
