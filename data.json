@@ -1,162 +1,135 @@
 {
- "edition": "Jueves 3 dic 2026 · 7:00",
- "editionDate": "2026-12-03",
+ "edition": "Viernes 4 dic 2026 · 7:00",
+ "editionDate": "2026-12-04",
  "draft": "",
  "mood": {
   "light": "a",
-  "title": "Europa sube, la tecnología duda",
-  "text": "Inditex confirma la fortaleza del consumo y Europa encadena cinco subidas, pero en EE. UU. el software y Nvidia vuelven a pinchar, con el bono a 10 años por encima del 5 %. Selectividad."
+  "title": "Empleo y cifrado",
+  "text": "El mercado llega al dato de empleo con la economía de EE. UU. fuerte y la Fed decidiendo el miércoles. La alerta sobre el cifrado añade un riesgo nuevo para la banca y las criptomonedas. Viernes para no forzar."
  },
  "meme": {
-  "top": "Inditex: récord",
-  "bottom": "Salesforce: −10 % fuera de hora",
+  "top": "Yo cambiando la contraseña del bróker",
+  "bottom": "Por si acaso",
   "tag": "meme del día",
   "mood": "a"
  },
  "meme2": {
-  "top": "Europa cinco días seguidos al alza",
-  "bottom": "Tampoco hace falta perseguirla",
+  "top": "Dato de empleo a las 14:30",
+  "bottom": "Las órdenes, mejor a las 15:00",
   "tag": "sabiduría ancestral",
-  "mood": "g"
+  "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.647,1",
-   "c": 0.91
+   "v": "19.590,0",
+   "c": -0.29
   },
   {
    "n": "DAX",
-   "v": "25.801,2",
-   "c": 0.95
+   "v": "25.812,7",
+   "c": 0.04
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.210,6",
-   "c": 1.19
+   "v": "6.221,0",
+   "c": 0.17
   },
   {
    "n": "CAC 40",
-   "v": "8.359,1",
-   "c": 1.72
+   "v": "8.365,6",
+   "c": 0.08
   },
   {
    "n": "S&P 500",
-   "v": "7.401,3",
-   "c": -0.04
+   "v": "7.406,0",
+   "c": 0.06
   },
   {
    "n": "Nasdaq",
-   "v": "24.689,0",
-   "c": -0.45
+   "v": "24.773,0",
+   "c": 0.34
   },
   {
    "n": "Dow Jones",
-   "v": "51.257,3",
-   "c": 0.63
+   "v": "51.156,9",
+   "c": -0.2
   }
  ],
- "ticksNote": "Cierres del miércoles 2. Esta madrugada, el futuro del Dow cede un 0,5 % y el del Nasdaq 100 sube un 0,2 %.",
+ "ticksNote": "Cierres del jueves 3. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Inditex, récord:</b> gana 4.982 M€ en nueve meses (+7,8 %), vende 30.525 M€ (+8,4 %) y sus ventas de noviembre crecen un 8 %. Sube un 1,8 % y el IBEX un 0,91 %, hasta 19.647,1.",
-  "<b>Europa, quinta sesión al alza:</b> CAC +1,72 %, Euro Stoxx 50 +1,19 % y DAX +0,95 %. Grifols, la peor del IBEX (−9,17 %).",
-  "<b>Wall Street, mixto:</b> el Dow sube un 0,63 % hasta 51.257, el S&P 500 queda plano y el Nasdaq cae un 0,45 %. Nvidia baja un 3 % tras la comparecencia de Huang en el Congreso.",
-  "<b>Software dividido:</b> Salesforce cae un 10 % fuera de hora por una previsión floja; Snowflake sube un 8 % tras batir y elevar previsiones.",
-  "<b>Hoy:</b> Dollar General antes de abrir. El bono a 10 años de EE. UU. sube por encima del 5 % con el petróleo al alza."
+  "<b>Hoy, informe de empleo de EE. UU.</b> (noviembre) a las 14:30, hora de España. Ayer, las peticiones de subsidio bajaron a 181.000, mínimos históricos, y el ISM de servicios subió a 55,8.",
+  "<b>Alerta sobre el cifrado:</b> el Gobierno de EE. UU. advirtió de una amenaza para la seguridad en Internet detectada por empresas de IA. El bitcoin cayó a niveles de hace dos años y la banca española fue la más castigada.",
+  "<b>IBEX −0,29 % hasta 19.590</b> y corta cinco sesiones de subidas. Europa, plana (Euro Stoxx 50 +0,17 %).",
+  "<b>Wall Street, mixto:</b> S&P 500 +0,06 %, Nasdaq +0,34 % y Dow −0,20 %, que corta siete sesiones al alza.",
+  "<b>La semana que viene:</b> Fed, Broadcom y Adobe el miércoles 9; IPC de EE. UU. y Costco el jueves 10."
  ],
- "quote": "En bolsa no se paga el pasado, se paga lo que viene: por eso una previsión pesa más que un récord.",
+ "quote": "El día del dato de empleo, la paciencia rinde más que la velocidad.",
  "stocks": [
+  {
+   "n": "Banco Santander",
+   "m": "es",
+   "c": "ES",
+   "tag": "La banca cae por el cifrado",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Todos los bancos del IBEX cayeron el jueves tras la advertencia del Gobierno de EE. UU. sobre una amenaza para el cifrado detectada por empresas de IA. Riesgo nuevo y difícil de valorar.",
+   "lvl": "Esperar a que se aclare el alcance",
+   "ev": "Empleo EE. UU. hoy 14:30",
+   "quip": "Cuando tiembla la contraseña, tiembla el banco."
+  },
+  {
+   "n": "Aena",
+   "m": "es",
+   "c": "ES",
+   "tag": "Aplaza su plan estratégico",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Ha aplazado la presentación de su Plan Estratégico 2027-2031 hasta después de la formación de Gobierno tras las elecciones. Más espera para conocer inversiones y tarifas.",
+   "lvl": "—",
+   "ev": "Plan estratégico aplazado",
+   "quip": "Retraso en la puerta de embarque."
+  },
+  {
+   "n": "Fluidra",
+   "m": "es",
+   "c": "ES",
+   "tag": "Recorte de JP Morgan",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Cayó el jueves después de que JP Morgan recortara su valoración.",
+   "lvl": "Esperar a ver suelo",
+   "ev": "—",
+   "quip": "Agua fría para la piscina."
+  },
   {
    "n": "Dollar General",
    "m": "us",
    "c": "US",
-   "earn": "2026-12-03",
-   "tag": "Resultados hoy antes de abrir",
+   "tag": "Bate y sube previsión",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Presenta hoy antes de la apertura de Wall Street. Termómetro del consumidor de rentas bajas tras el Black Friday; Dollar Tree subió un 11 % al batir la semana pasada.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 3 dic · antes de abrir",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "Inditex",
-   "m": "es",
-   "c": "ES",
-   "tag": "Resultados récord",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Ganó 4.982 M€ en nueve meses (+7,8 %), con ventas de 30.525 M€ (+8,4 %), y sus ventas entre el 1 y el 28 de noviembre crecen un 8 %. Subió un 1,8 % y lideró al IBEX en la apertura.",
-   "lvl": "Consolidar la subida",
+   "why": "Batió en beneficio (1,49 $ por acción), sus visitas a tienda suben por sexto trimestre seguido y elevó la parte baja de su previsión. La acción pasó de caer un 4 % antes de abrir a terminar cerca del −1 %.",
+   "lvl": "Recuperar el nivel previo a resultados",
    "ev": "—",
-   "quip": "Zara no conoce las rebajas en bolsa."
+   "quip": "Barato por fuera, sólido por dentro."
   },
   {
-   "n": "Grifols",
-   "m": "es",
-   "c": "ES",
-   "tag": "Cae un 9,2 %",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "La peor del IBEX el miércoles, con una caída del 9,17 %. Mucha volatilidad: mejor esperar a que se estabilice.",
-   "lvl": "Esperar a ver suelo",
-   "ev": "—",
-   "quip": "Hemorragia en el plasma."
-  },
-  {
-   "n": "Indra",
-   "m": "es",
-   "c": "ES",
-   "tag": "Lidera el IBEX",
+   "n": "Broadcom",
+   "m": "us",
+   "c": "US",
+   "tag": "Resultados el miércoles 9",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Encabezó las subidas del IBEX el miércoles, en un día en que Europa compró industriales y defensa.",
+   "why": "Presenta el miércoles 9 tras el cierre, el mismo día que la Fed decide tipos. Será la gran prueba de los chips de IA tras el examen de Nvidia en el Congreso.",
    "lvl": "—",
-   "ev": "—",
-   "quip": "La defensa sigue en racha."
-  },
-  {
-   "n": "Salesforce",
-   "m": "us",
-   "c": "US",
-   "tag": "−10 % fuera de hora",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Batió en el trimestre, pero prevé ingresos de 12.140–12.290 M$ en el cuarto trimestre, por debajo de los 12.340 M$ esperados. El software por licencias sigue castigado.",
-   "lvl": "Esperar a ver suelo",
-   "ev": "—",
-   "quip": "Las nubes de Salesforce no dan sombra a Snowflake."
-  },
-  {
-   "n": "Snowflake",
-   "m": "us",
-   "c": "US",
-   "tag": "+8 % fuera de hora",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Ingresos de producto +45 % y previsión anual al alza. El mercado premia el software que cobra por uso frente al que cobra por licencia.",
-   "lvl": "Mantener la subida en la apertura",
-   "ev": "—",
-   "quip": "Copo de nieve en racha."
-  },
-  {
-   "n": "Nvidia",
-   "m": "us",
-   "c": "US",
-   "tag": "Cae un 3 %",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Bajó un 3 % el miércoles tras la comparecencia de Jensen Huang ante el Congreso, que admitió que algunos chips de la compañía acabaron en China. Riesgo político al alza.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Doce horas de preguntas y una de bajadas."
+   "ev": "Resultados 9 dic · ≈22:00",
+   "quip": "Miércoles de doble examen."
   }
  ],
  "events": [
@@ -167,9 +140,9 @@
    "hot": true
   },
   {
-   "d": "2026-12-09",
-   "t": "Broadcom: resultados (≈22:00)",
-   "s": "Prueba clave para los chips de IA"
+   "d": "2026-12-10",
+   "t": "IPC de EE. UU. (noviembre), 14:30",
+   "s": "Clave para la Fed"
   },
   {
    "d": "2026-12-17",
@@ -237,16 +210,14 @@
    "h": "≈22:00",
    "n": "Marvell",
    "c": "US",
-   "s": "Ingresos récord de 3.160 M$ (+52 %), BPA 1,11 $ vs 1,09 $ y previsión de 3.900 M$ · −5 % fuera de hora (dudas por la compra de Lumentum)",
-   "hot": true
+   "s": "Ingresos récord de 3.160 M$ (+52 %), BPA 1,11 $ vs 1,09 $ y previsión de 3.900 M$ · −5 % fuera de hora (dudas por la compra de Lumentum)"
   },
   {
    "d": "2026-12-01",
    "h": "≈22:00",
    "n": "CrowdStrike",
    "c": "US",
-   "s": "Publicado tras el cierre · reacción por confirmar",
-   "hot": true
+   "s": "Publicado tras el cierre · reacción por confirmar"
   },
   {
    "d": "2026-12-01",
@@ -274,16 +245,14 @@
    "h": "antes de abrir",
    "n": "Inditex",
    "c": "ES",
-   "s": "Beneficio de 4.982 M€ (+7,8 %) y ventas de 30.525 M€ (+8,4 %); del 1 al 28 de noviembre vende un 8 % más · +1,8 %",
-   "hot": true
+   "s": "Beneficio de 4.982 M€ (+7,8 %) y ventas de 30.525 M€ (+8,4 %); del 1 al 28 de noviembre vende un 8 % más · +1,8 %"
   },
   {
    "d": "2026-12-02",
    "h": "≈22:00",
    "n": "Salesforce",
    "c": "US",
-   "s": "BPA 4,14 $ e ingresos de 11.630 M$, pero previsión del 4.º trimestre por debajo de lo esperado · −10 % fuera de hora",
-   "hot": true
+   "s": "BPA 4,14 $ e ingresos de 11.630 M$, pero previsión del 4.º trimestre floja · −10 % fuera de hora el miércoles"
   },
   {
    "d": "2026-12-02",
@@ -297,9 +266,33 @@
    "h": "antes de abrir",
    "n": "Dollar General",
    "c": "US",
-   "s": "Tiendas de bajo coste"
+   "s": "BPA 1,49 $ vs 1,41 $ esperado, ventas de 11.130 M$ (en línea) y sube la parte baja de su previsión · ≈ −1 % tras abrir con −4 %"
+  },
+  {
+   "d": "2026-12-09",
+   "h": "≈22:00",
+   "n": "Broadcom",
+   "c": "US",
+   "s": "Chips para IA y redes",
+   "hot": true
+  },
+  {
+   "d": "2026-12-09",
+   "h": "≈22:00",
+   "n": "Adobe",
+   "c": "US",
+   "s": "Software creativo",
+   "hot": true
+  },
+  {
+   "d": "2026-12-10",
+   "h": "≈22:00",
+   "n": "Costco",
+   "c": "US",
+   "s": "Grandes almacenes",
+   "hot": true
   }
  ],
- "earningsNote": "Hora de España. «Antes de abrir» = antes de las 9:00 en España o de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Broadcom presenta el 9 de diciembre. Bandera y siglas: país de la sede.",
- "stocksNote": "Primero, las empresas que presentan resultados de hoy a viernes (solo Dollar General). Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "earningsNote": "Hora de España. «Antes de abrir» = antes de las 9:00 en España o de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Oracle, AutoZone y Lululemon aún no tienen fecha confirmada en fuentes coincidentes. Bandera y siglas: país de la sede.",
+ "stocksNote": "Hoy viernes no presenta resultados ninguna gran empresa. El radar va con valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
