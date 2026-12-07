@@ -1,135 +1,219 @@
 {
- "edition": "Viernes 4 dic 2026 · 7:00",
- "editionDate": "2026-12-04",
+ "edition": "Lunes 7 dic 2026 · 7:00",
+ "editionDate": "2026-12-07",
  "draft": "",
  "mood": {
   "light": "a",
-  "title": "Empleo y cifrado",
-  "text": "El mercado llega al dato de empleo con la economía de EE. UU. fuerte y la Fed decidiendo el miércoles. La alerta sobre el cifrado añade un riesgo nuevo para la banca y las criptomonedas. Viernes para no forzar."
+  "title": "Semana de Fed y de IA",
+  "text": "El mal dato de empleo rebaja la presión sobre la Fed, pero la IA vuelve a generar dudas. El miércoles se juntan la decisión de tipos y Broadcom: semana para ir con poca carga y mucha paciencia."
  },
  "meme": {
-  "top": "Yo cambiando la contraseña del bróker",
-  "bottom": "Por si acaso",
+  "top": "La Fed: «el mercado laboral es sólido»",
+  "bottom": "Noviembre: −6.000 empleos",
   "tag": "meme del día",
   "mood": "a"
  },
  "meme2": {
-  "top": "Dato de empleo a las 14:30",
-  "bottom": "Las órdenes, mejor a las 15:00",
+  "top": "Fed y Broadcom el mismo miércoles",
+  "bottom": "Ese día, mejor mirar que operar",
   "tag": "sabiduría ancestral",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.590,0",
-   "c": -0.29
+   "v": "19.466,3",
+   "c": -0.63
   },
   {
    "n": "DAX",
-   "v": "25.812,7",
-   "c": 0.04
+   "v": "25.917,1",
+   "c": 0.4
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.221,0",
-   "c": 0.17
+   "v": "6.208",
+   "c": -0.21
   },
   {
    "n": "CAC 40",
-   "v": "8.365,6",
-   "c": 0.08
+   "v": "8.347,4",
+   "c": -0.22
   },
   {
    "n": "S&P 500",
-   "v": "7.406,0",
-   "c": 0.06
+   "v": "7.297,1",
+   "c": -1.47
   },
   {
    "n": "Nasdaq",
-   "v": "24.773,0",
-   "c": 0.34
+   "v": "24.186,8",
+   "c": -2.4
   },
   {
    "n": "Dow Jones",
-   "v": "51.156,9",
-   "c": -0.2
+   "v": "50.760,8",
+   "c": -0.78
   }
  ],
- "ticksNote": "Cierres del jueves 3. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del viernes 4. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Hoy, informe de empleo de EE. UU.</b> (noviembre) a las 14:30, hora de España. Ayer, las peticiones de subsidio bajaron a 181.000, mínimos históricos, y el ISM de servicios subió a 55,8.",
-  "<b>Alerta sobre el cifrado:</b> el Gobierno de EE. UU. advirtió de una amenaza para la seguridad en Internet detectada por empresas de IA. El bitcoin cayó a niveles de hace dos años y la banca española fue la más castigada.",
-  "<b>IBEX −0,29 % hasta 19.590</b> y corta cinco sesiones de subidas. Europa, plana (Euro Stoxx 50 +0,17 %).",
-  "<b>Wall Street, mixto:</b> S&P 500 +0,06 %, Nasdaq +0,34 % y Dow −0,20 %, que corta siete sesiones al alza.",
-  "<b>La semana que viene:</b> Fed, Broadcom y Adobe el miércoles 9; IPC de EE. UU. y Costco el jueves 10."
+  "<b>Empleo débil en EE. UU.:</b> en noviembre se destruyeron 6.000 empleos, frente a los 86.000 creados que se esperaban. El bono a 10 años bajó al 5,02 % porque el dato enfría las expectativas de subidas de tipos.",
+  "<b>La IA vuelve a pinchar:</b> el Nasdaq cayó un 2,4 % y el S&P 500 un 1,47 % el viernes, tras las informaciones de que OpenAI no alcanza sus objetivos internos de ingresos.",
+  "<b>IBEX −0,63 % hasta 19.466,3</b>, aunque sube un 0,4 % en la semana. Indra (+2,45 %) y Rovi lideran; ACS (−2,96 %) y Ferrovial, a la cola.",
+  "<b>Semana clave:</b> Fed y resultados de Broadcom y Adobe el miércoles 9; IPC de EE. UU. y Costco el jueves 10.",
+  "<b>Mañana, 8 de diciembre:</b> festivo en España, pero la Bolsa abre con normalidad (calendario de BME)."
  ],
- "quote": "El día del dato de empleo, la paciencia rinde más que la velocidad.",
+ "quote": "Cuando coinciden varios acontecimientos en el mismo día, reducir la posición es una forma de análisis.",
  "stocks": [
   {
-   "n": "Banco Santander",
-   "m": "es",
-   "c": "ES",
-   "tag": "La banca cae por el cifrado",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Todos los bancos del IBEX cayeron el jueves tras la advertencia del Gobierno de EE. UU. sobre una amenaza para el cifrado detectada por empresas de IA. Riesgo nuevo y difícil de valorar.",
-   "lvl": "Esperar a que se aclare el alcance",
-   "ev": "Empleo EE. UU. hoy 14:30",
-   "quip": "Cuando tiembla la contraseña, tiembla el banco."
-  },
-  {
-   "n": "Aena",
-   "m": "es",
-   "c": "ES",
-   "tag": "Aplaza su plan estratégico",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Ha aplazado la presentación de su Plan Estratégico 2027-2031 hasta después de la formación de Gobierno tras las elecciones. Más espera para conocer inversiones y tarifas.",
-   "lvl": "—",
-   "ev": "Plan estratégico aplazado",
-   "quip": "Retraso en la puerta de embarque."
-  },
-  {
-   "n": "Fluidra",
-   "m": "es",
-   "c": "ES",
-   "tag": "Recorte de JP Morgan",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Cayó el jueves después de que JP Morgan recortara su valoración.",
-   "lvl": "Esperar a ver suelo",
-   "ev": "—",
-   "quip": "Agua fría para la piscina."
-  },
-  {
-   "n": "Dollar General",
+   "n": "AutoZone",
    "m": "us",
    "c": "US",
-   "tag": "Bate y sube previsión",
+   "earn": "2026-12-08",
+   "tag": "Resultados mar antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Batió en beneficio (1,49 $ por acción), sus visitas a tienda suben por sexto trimestre seguido y elevó la parte baja de su previsión. La acción pasó de caer un 4 % antes de abrir a terminar cerca del −1 %.",
-   "lvl": "Recuperar el nivel previo a resultados",
-   "ev": "—",
-   "quip": "Barato por fuera, sólido por dentro."
+   "why": "Termómetro del consumo «necesario»: el coche se repara aunque la economía flojee.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 8 dic · antes de abrir",
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Synopsys",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-08",
+   "tag": "Resultados mar ≈22:00",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Diseña las herramientas con las que se hacen los chips de IA: su previsión dirá si sigue la inversión en semiconductores.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 8 dic · ≈22:00",
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Lululemon",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-08",
+   "tag": "Resultados mar ≈22:00",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Consumo de gama alta en plena campaña de Navidad; viene de varios trimestres de dudas en EE. UU.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 8 dic · ≈22:00",
+   "quip": "Primero los números, luego la apuesta."
   },
   {
    "n": "Broadcom",
    "m": "us",
    "c": "US",
-   "tag": "Resultados el miércoles 9",
+   "earn": "2026-12-09",
+   "tag": "Resultados mié ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Presenta el miércoles 9 tras el cierre, el mismo día que la Fed decide tipos. Será la gran prueba de los chips de IA tras el examen de Nvidia en el Congreso.",
-   "lvl": "—",
+   "why": "La gran cita de la semana: presenta el mismo día que la Fed decide tipos, con la IA de nuevo en duda tras el viernes.",
+   "lvl": "Reacción a los resultados",
    "ev": "Resultados 9 dic · ≈22:00",
-   "quip": "Miércoles de doble examen."
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Adobe",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-09",
+   "tag": "Resultados mié ≈22:00",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Software por licencias, el segmento más castigado (Salesforce −10 % la semana pasada). El mercado mira si la IA le resta o le suma.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 9 dic · ≈22:00",
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Costco",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-10",
+   "tag": "Resultados jue ≈22:00",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Presenta tras el IPC del jueves: sus ventas de noviembre y el margen dirán cómo va el consumidor medio.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 10 dic · ≈22:00",
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Indra",
+   "m": "es",
+   "c": "ES",
+   "tag": "Lidera el IBEX",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "La mejor del IBEX el viernes (+2,45 %) en un día de caídas. La defensa sigue entre los sectores favoritos.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Ni el cifrado ni la IA la frenan."
+  },
+  {
+   "n": "ACS",
+   "m": "es",
+   "c": "ES",
+   "tag": "Peor del IBEX",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Encabezó las caídas del viernes (−2,96 %), con Ferrovial (−1,97 %) y la banca detrás. Construcción e infraestructuras, a la espera del nuevo Gobierno.",
+   "lvl": "Esperar a ver suelo",
+   "ev": "Negociación de Gobierno",
+   "quip": "Obra parada hasta nuevo aviso."
+  },
+  {
+   "n": "Rovi",
+   "m": "es",
+   "c": "ES",
+   "tag": "Sube un 2,35 %",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Segunda mejor del IBEX el viernes (+2,35 %), en un día en que el dinero buscó valores alejados de la tecnología.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Farmacia de guardia en la bolsa."
+  },
+  {
+   "n": "Nvidia",
+   "m": "us",
+   "c": "US",
+   "tag": "La IA vuelve a caer",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Los valores de IA hundieron al Nasdaq un 2,4 % el viernes tras las informaciones de que OpenAI no alcanza sus objetivos internos de ingresos. Broadcom, el miércoles, será la siguiente prueba.",
+   "lvl": "Esperar a Broadcom",
+   "ev": "Broadcom 9 dic",
+   "quip": "Cuando el cliente duda, el proveedor tiembla."
+  },
+  {
+   "n": "Oracle",
+   "m": "us",
+   "c": "US",
+   "tag": "Resultados el lunes 14",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Muy expuesta a OpenAI como cliente de su nube. Con las dudas sobre los ingresos de OpenAI, sus resultados del lunes 14 se esperan con lupa.",
+   "lvl": "—",
+   "ev": "Resultados 14 dic",
+   "quip": "La nube también tiene nubarrones."
   }
  ],
  "events": [
@@ -143,6 +227,11 @@
    "d": "2026-12-10",
    "t": "IPC de EE. UU. (noviembre), 14:30",
    "s": "Clave para la Fed"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Oracle: resultados (≈22:00)",
+   "s": "Exposición a OpenAI"
   },
   {
    "d": "2026-12-17",
@@ -206,67 +295,26 @@
  ],
  "earnings": [
   {
-   "d": "2026-12-01",
-   "h": "≈22:00",
-   "n": "Marvell",
-   "c": "US",
-   "s": "Ingresos récord de 3.160 M$ (+52 %), BPA 1,11 $ vs 1,09 $ y previsión de 3.900 M$ · −5 % fuera de hora (dudas por la compra de Lumentum)"
-  },
-  {
-   "d": "2026-12-01",
-   "h": "≈22:00",
-   "n": "CrowdStrike",
-   "c": "US",
-   "s": "Publicado tras el cierre · reacción por confirmar"
-  },
-  {
-   "d": "2026-12-01",
-   "h": "≈22:00",
-   "n": "Okta",
-   "c": "US",
-   "s": "BPA 1,04 $ vs 0,93 $, pero previsión floja para el 4.º trimestre · −8 % fuera de hora"
-  },
-  {
-   "d": "2026-12-01",
-   "h": "≈22:00",
-   "n": "MongoDB",
-   "c": "US",
-   "s": "BPA 1,68 $ vs 1,61 $, ingresos 781,7 M$ y sube previsión · ≈ −7 % fuera de hora"
-  },
-  {
-   "d": "2026-12-01",
-   "h": "≈22:00",
-   "n": "NetApp",
-   "c": "US",
-   "s": "Publicado tras el cierre · reacción por confirmar"
-  },
-  {
-   "d": "2026-12-02",
+   "d": "2026-12-08",
    "h": "antes de abrir",
-   "n": "Inditex",
-   "c": "ES",
-   "s": "Beneficio de 4.982 M€ (+7,8 %) y ventas de 30.525 M€ (+8,4 %); del 1 al 28 de noviembre vende un 8 % más · +1,8 %"
+   "n": "AutoZone",
+   "c": "US",
+   "s": "Recambios de automóvil"
   },
   {
-   "d": "2026-12-02",
+   "d": "2026-12-08",
    "h": "≈22:00",
-   "n": "Salesforce",
+   "n": "Synopsys",
    "c": "US",
-   "s": "BPA 4,14 $ e ingresos de 11.630 M$, pero previsión del 4.º trimestre floja · −10 % fuera de hora el miércoles"
+   "s": "Software de diseño de chips",
+   "hot": true
   },
   {
-   "d": "2026-12-02",
+   "d": "2026-12-08",
    "h": "≈22:00",
-   "n": "Snowflake",
+   "n": "Lululemon",
    "c": "US",
-   "s": "Ingresos de 1.740 M$ (+43 %) frente a 1.650 M$ esperados y sube previsión · +8 % fuera de hora"
-  },
-  {
-   "d": "2026-12-03",
-   "h": "antes de abrir",
-   "n": "Dollar General",
-   "c": "US",
-   "s": "BPA 1,49 $ vs 1,41 $ esperado, ventas de 11.130 M$ (en línea) y sube la parte baja de su previsión · ≈ −1 % tras abrir con −4 %"
+   "s": "Ropa deportiva"
   },
   {
    "d": "2026-12-09",
@@ -293,6 +341,6 @@
    "hot": true
   }
  ],
- "earningsNote": "Hora de España. «Antes de abrir» = antes de las 9:00 en España o de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Oracle, AutoZone y Lululemon aún no tienen fecha confirmada en fuentes coincidentes. Bandera y siglas: país de la sede.",
- "stocksNote": "Hoy viernes no presenta resultados ninguna gran empresa. El radar va con valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Oracle presenta el lunes 14. Bandera y siglas: país de la sede.",
+ "stocksNote": "Primero, todas las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
