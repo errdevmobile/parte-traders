@@ -1,77 +1,77 @@
 {
- "edition": "Lunes 7 dic 2026 · 7:00",
- "editionDate": "2026-12-07",
+ "edition": "Martes 8 dic 2026 · 7:00",
+ "editionDate": "2026-12-08",
  "draft": "",
  "mood": {
-  "light": "a",
-  "title": "Semana de Fed y de IA",
-  "text": "El mal dato de empleo rebaja la presión sobre la Fed, pero la IA vuelve a generar dudas. El miércoles se juntan la decisión de tipos y Broadcom: semana para ir con poca carga y mucha paciencia."
+  "light": "r",
+  "title": "Nvidia preocupa en la víspera de la Fed",
+  "text": "Wall Street encadena dos caídas fuertes con Nvidia y Tesla en el foco, y mañana la Fed sube tipos casi con seguridad. Europa aguanta mejor, refugiada en eléctricas y defensivos. Día de prudencia."
  },
  "meme": {
-  "top": "La Fed: «el mercado laboral es sólido»",
-  "bottom": "Noviembre: −6.000 empleos",
+  "top": "Nvidia: «el informe va con retraso»",
+  "bottom": "Los inversores: «como mi declaración de la renta»",
   "tag": "meme del día",
-  "mood": "a"
+  "mood": "r"
  },
  "meme2": {
-  "top": "Fed y Broadcom el mismo miércoles",
-  "bottom": "Ese día, mejor mirar que operar",
+  "top": "Festivo en España",
+  "bottom": "La bolsa no se entera",
   "tag": "sabiduría ancestral",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.466,3",
-   "c": -0.63
+   "v": "19.498,4",
+   "c": 0.16
   },
   {
    "n": "DAX",
-   "v": "25.917,1",
-   "c": 0.4
+   "v": "25.799,4",
+   "c": -0.45
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.208",
+   "v": "6.188,4",
    "c": -0.21
   },
   {
    "n": "CAC 40",
-   "v": "8.347,4",
-   "c": -0.22
+   "v": "8.346,8",
+   "c": -0.01
   },
   {
    "n": "S&P 500",
-   "v": "7.297,1",
-   "c": -1.47
+   "v": "7.222,5",
+   "c": -1.02
   },
   {
    "n": "Nasdaq",
-   "v": "24.186,8",
-   "c": -2.4
+   "v": "23.826,0",
+   "c": -1.49
   },
   {
    "n": "Dow Jones",
-   "v": "50.760,8",
-   "c": -0.78
+   "v": "50.420,6",
+   "c": -0.67
   }
  ],
- "ticksNote": "Cierres del viernes 4. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del lunes 7. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Empleo débil en EE. UU.:</b> en noviembre se destruyeron 6.000 empleos, frente a los 86.000 creados que se esperaban. El bono a 10 años bajó al 5,02 % porque el dato enfría las expectativas de subidas de tipos.",
-  "<b>La IA vuelve a pinchar:</b> el Nasdaq cayó un 2,4 % y el S&P 500 un 1,47 % el viernes, tras las informaciones de que OpenAI no alcanza sus objetivos internos de ingresos.",
-  "<b>IBEX −0,63 % hasta 19.466,3</b>, aunque sube un 0,4 % en la semana. Indra (+2,45 %) y Rovi lideran; ACS (−2,96 %) y Ferrovial, a la cola.",
-  "<b>Semana clave:</b> Fed y resultados de Broadcom y Adobe el miércoles 9; IPC de EE. UU. y Costco el jueves 10.",
-  "<b>Mañana, 8 de diciembre:</b> festivo en España, pero la Bolsa abre con normalidad (calendario de BME)."
+  "<b>Previa de la Fed (mañana, 20:00 hora de España):</b> el mercado da cerca de un 94 % de probabilidad a una subida de 0,25 puntos, hasta el 4,00 %–4,25 %, y apenas un 6 % a una de medio punto. Habrá nuevas proyecciones y rueda de prensa de Kevin Warsh.",
+  "<b>Wall Street, segundo día a la baja:</b> el S&P 500 cae un 1 % y el Nasdaq un 1,5 %. Nvidia retrasa la presentación de su informe trimestral y Tesla rompe las negociaciones de fusión con SpaceX.",
+  "<b>IBEX +0,16 % hasta 19.498,4</b>, con Puig, Endesa, Cellnex y Naturgy al frente. El DAX cae un 0,45 %.",
+  "<b>Hoy:</b> AutoZone antes de abrir; Synopsys y Lululemon tras el cierre. Hoy es festivo en España, pero la Bolsa abre con normalidad.",
+  "<b>Miércoles:</b> Fed, Broadcom y Adobe. <b>Jueves:</b> IPC de EE. UU. y Costco."
  ],
- "quote": "Cuando coinciden varios acontecimientos en el mismo día, reducir la posición es una forma de análisis.",
+ "quote": "Cuando una empresa retrasa sus cuentas, el mercado rellena el hueco con miedo.",
  "stocks": [
   {
    "n": "AutoZone",
    "m": "us",
    "c": "US",
    "earn": "2026-12-08",
-   "tag": "Resultados mar antes de abrir",
+   "tag": "Resultados hoy antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -85,7 +85,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-08",
-   "tag": "Resultados mar ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -99,7 +99,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-08",
-   "tag": "Resultados mar ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -151,76 +151,63 @@
    "quip": "Primero los números, luego la apuesta."
   },
   {
-   "n": "Indra",
+   "n": "Puig",
    "m": "es",
    "c": "ES",
    "tag": "Lidera el IBEX",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La mejor del IBEX el viernes (+2,45 %) en un día de caídas. La defensa sigue entre los sectores favoritos.",
+   "why": "Encabezó las subidas del IBEX el lunes junto a Endesa, Cellnex y Naturgy, en un día de rotación hacia valores alejados de la tecnología.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Ni el cifrado ni la IA la frenan."
+   "quip": "Perfume para un mercado nervioso."
   },
   {
-   "n": "ACS",
+   "n": "Endesa",
    "m": "es",
    "c": "ES",
-   "tag": "Peor del IBEX",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Encabezó las caídas del viernes (−2,96 %), con Ferrovial (−1,97 %) y la banca detrás. Construcción e infraestructuras, a la espera del nuevo Gobierno.",
-   "lvl": "Esperar a ver suelo",
-   "ev": "Negociación de Gobierno",
-   "quip": "Obra parada hasta nuevo aviso."
-  },
-  {
-   "n": "Rovi",
-   "m": "es",
-   "c": "ES",
-   "tag": "Sube un 2,35 %",
+   "tag": "Eléctricas al alza",
    "p": "—",
    "v15": "wait",
-   "v1m": "wait",
-   "why": "Segunda mejor del IBEX el viernes (+2,35 %), en un día en que el dinero buscó valores alejados de la tecnología.",
+   "v1m": "in",
+   "why": "Las eléctricas tiraron del IBEX el lunes. En semanas de dudas con la IA y subidas de tipos, el dinero busca valores defensivos con dividendo.",
    "lvl": "—",
-   "ev": "—",
-   "quip": "Farmacia de guardia en la bolsa."
+   "ev": "Fed 9 dic",
+   "quip": "Cuando todo tiembla, se enciende la luz."
   },
   {
    "n": "Nvidia",
    "m": "us",
    "c": "US",
-   "tag": "La IA vuelve a caer",
+   "tag": "Retrasa su informe",
    "p": "—",
    "v15": "no",
    "v1m": "wait",
-   "why": "Los valores de IA hundieron al Nasdaq un 2,4 % el viernes tras las informaciones de que OpenAI no alcanza sus objetivos internos de ingresos. Broadcom, el miércoles, será la siguiente prueba.",
-   "lvl": "Esperar a Broadcom",
-   "ev": "Broadcom 9 dic",
-   "quip": "Cuando el cliente duda, el proveedor tiembla."
+   "why": "Fue el mayor lastre del S&P 500 el lunes tras retrasar la presentación de su informe trimestral, que tiene hasta el miércoles. Riesgo de gobierno corporativo: mejor fuera hasta que lo publique.",
+   "lvl": "Esperar al informe",
+   "ev": "Plazo del informe: mié 9",
+   "quip": "El examen se entrega tarde."
   },
   {
-   "n": "Oracle",
+   "n": "Tesla",
    "m": "us",
    "c": "US",
-   "tag": "Resultados el lunes 14",
+   "tag": "Rompe con SpaceX",
    "p": "—",
-   "v15": "wait",
+   "v15": "no",
    "v1m": "wait",
-   "why": "Muy expuesta a OpenAI como cliente de su nube. Con las dudas sobre los ingresos de OpenAI, sus resultados del lunes 14 se esperan con lupa.",
-   "lvl": "—",
-   "ev": "Resultados 14 dic",
-   "quip": "La nube también tiene nubarrones."
+   "why": "Se desplomó el lunes tras romper las negociaciones para fusionarse con SpaceX, que podría haber sido la mayor fusión de la historia.",
+   "lvl": "Esperar a ver suelo",
+   "ev": "—",
+   "quip": "Divorcio antes de la boda."
   }
  ],
  "events": [
   {
    "d": "2026-12-09",
-   "t": "Fed: decisión de tipos",
-   "s": "¿Sube 0,25 o 0,50?",
+   "t": "Fed: decisión de tipos (20:00)",
+   "s": "Se espera +0,25 pts, hasta 4,00 %–4,25 %",
    "hot": true
   },
   {
