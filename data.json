@@ -1,119 +1,77 @@
 {
- "edition": "Martes 8 dic 2026 · 7:00",
- "editionDate": "2026-12-08",
+ "edition": "Miércoles 9 dic 2026 · 7:00",
+ "editionDate": "2026-12-09",
  "draft": "",
  "mood": {
-  "light": "r",
-  "title": "Nvidia preocupa en la víspera de la Fed",
-  "text": "Wall Street encadena dos caídas fuertes con Nvidia y Tesla en el foco, y mañana la Fed sube tipos casi con seguridad. Europa aguanta mejor, refugiada en eléctricas y defensivos. Día de prudencia."
+  "light": "a",
+  "title": "Día de Fed y de Broadcom",
+  "text": "La subida de tipos se da por hecha: lo que moverá al mercado es el tono de Warsh y las proyecciones para 2027. Esta noche, Broadcom pone a prueba la IA. Mejor no tomar posiciones antes de las 20:00."
  },
  "meme": {
-  "top": "Nvidia: «el informe va con retraso»",
-  "bottom": "Los inversores: «como mi declaración de la renta»",
+  "top": "20:00 Fed · 22:00 Broadcom",
+  "bottom": "Yo: palomitas para toda la noche",
   "tag": "meme del día",
-  "mood": "r"
+  "mood": "a"
  },
  "meme2": {
-  "top": "Festivo en España",
-  "bottom": "La bolsa no se entera",
+  "top": "Subida de tipos descontada",
+  "bottom": "Lo importante es lo que digan después",
   "tag": "sabiduría ancestral",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.498,4",
-   "c": 0.16
+   "v": "19.399,8",
+   "c": -0.51
   },
   {
    "n": "DAX",
-   "v": "25.799,4",
-   "c": -0.45
+   "v": "25.759,0",
+   "c": -0.16
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.188,4",
-   "c": -0.21
+   "v": "6.173,9",
+   "c": -0.23
   },
   {
    "n": "CAC 40",
-   "v": "8.346,8",
-   "c": -0.01
+   "v": "8.310,5",
+   "c": -0.43
   },
   {
    "n": "S&P 500",
-   "v": "7.222,5",
-   "c": -1.02
+   "v": "7.257,1",
+   "c": 0.48
   },
   {
    "n": "Nasdaq",
-   "v": "23.826,0",
-   "c": -1.49
+   "v": "24.026,1",
+   "c": 0.84
   },
   {
    "n": "Dow Jones",
-   "v": "50.420,6",
-   "c": -0.67
+   "v": "50.738,8",
+   "c": 0.63
   }
  ],
- "ticksNote": "Cierres del lunes 7. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del martes 8. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Previa de la Fed (mañana, 20:00 hora de España):</b> el mercado da cerca de un 94 % de probabilidad a una subida de 0,25 puntos, hasta el 4,00 %–4,25 %, y apenas un 6 % a una de medio punto. Habrá nuevas proyecciones y rueda de prensa de Kevin Warsh.",
-  "<b>Wall Street, segundo día a la baja:</b> el S&P 500 cae un 1 % y el Nasdaq un 1,5 %. Nvidia retrasa la presentación de su informe trimestral y Tesla rompe las negociaciones de fusión con SpaceX.",
-  "<b>IBEX +0,16 % hasta 19.498,4</b>, con Puig, Endesa, Cellnex y Naturgy al frente. El DAX cae un 0,45 %.",
-  "<b>Hoy:</b> AutoZone antes de abrir; Synopsys y Lululemon tras el cierre. Hoy es festivo en España, pero la Bolsa abre con normalidad.",
-  "<b>Miércoles:</b> Fed, Broadcom y Adobe. <b>Jueves:</b> IPC de EE. UU. y Costco."
+  "<b>Hoy, la Fed (20:00 hora de España):</b> el mercado da un 93,6 % de probabilidad a una subida de 0,25 puntos, hasta el 4,00 %–4,25 %. Habrá nuevas proyecciones y rueda de prensa de Kevin Warsh.",
+  "<b>Esta noche, Broadcom y Adobe:</b> prueba para la IA y el software. Ayer, Synopsys subió cerca de un 7 % fuera de hora tras batir; Lululemon cayó otro tanto y AutoZone bajó pese a batir.",
+  "<b>Wall Street rebota:</b> S&P 500 +0,48 %, Nasdaq +0,84 % y Dow +0,63 %, con Microsoft y Apple al frente.",
+  "<b>Europa, en rojo:</b> IBEX −0,51 % hasta 19.399,8, con eléctricas e inmobiliarias a la baja. Indra y Amadeus, las mejores.",
+  "<b>Mañana:</b> IPC de EE. UU. (14:30) y Costco tras el cierre."
  ],
- "quote": "Cuando una empresa retrasa sus cuentas, el mercado rellena el hueco con miedo.",
+ "quote": "El mercado no reacciona a la subida que espera, sino a lo que se dice de las siguientes.",
  "stocks": [
-  {
-   "n": "AutoZone",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-08",
-   "tag": "Resultados hoy antes de abrir",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Termómetro del consumo «necesario»: el coche se repara aunque la economía flojee.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 8 dic · antes de abrir",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "Synopsys",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-08",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Diseña las herramientas con las que se hacen los chips de IA: su previsión dirá si sigue la inversión en semiconductores.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 8 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "Lululemon",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-08",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Consumo de gama alta en plena campaña de Navidad; viene de varios trimestres de dudas en EE. UU.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 8 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
   {
    "n": "Broadcom",
    "m": "us",
    "c": "US",
    "earn": "2026-12-09",
-   "tag": "Resultados mié ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -127,7 +85,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-09",
-   "tag": "Resultados mié ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -151,56 +109,69 @@
    "quip": "Primero los números, luego la apuesta."
   },
   {
-   "n": "Puig",
-   "m": "es",
-   "c": "ES",
-   "tag": "Lidera el IBEX",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Encabezó las subidas del IBEX el lunes junto a Endesa, Cellnex y Naturgy, en un día de rotación hacia valores alejados de la tecnología.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Perfume para un mercado nervioso."
-  },
-  {
-   "n": "Endesa",
-   "m": "es",
-   "c": "ES",
-   "tag": "Eléctricas al alza",
+   "n": "Synopsys",
+   "m": "us",
+   "c": "US",
+   "tag": "+7 % fuera de hora",
    "p": "—",
    "v15": "wait",
    "v1m": "in",
-   "why": "Las eléctricas tiraron del IBEX el lunes. En semanas de dudas con la IA y subidas de tipos, el dinero busca valores defensivos con dividendo.",
-   "lvl": "—",
-   "ev": "Fed 9 dic",
-   "quip": "Cuando todo tiembla, se enciende la luz."
+   "why": "Batió con holgura (BPA de 4,42 $ frente a 4,12 $). Buena señal para la inversión en chips justo antes de Broadcom esta noche.",
+   "lvl": "Mantener la subida en la apertura",
+   "ev": "Broadcom hoy",
+   "quip": "Los planos de la IA siguen vendiéndose."
   },
   {
-   "n": "Nvidia",
+   "n": "Lululemon",
    "m": "us",
    "c": "US",
-   "tag": "Retrasa su informe",
+   "tag": "−7 % fuera de hora",
    "p": "—",
    "v15": "no",
    "v1m": "wait",
-   "why": "Fue el mayor lastre del S&P 500 el lunes tras retrasar la presentación de su informe trimestral, que tiene hasta el miércoles. Riesgo de gobierno corporativo: mejor fuera hasta que lo publique.",
-   "lvl": "Esperar al informe",
-   "ev": "Plazo del informe: mié 9",
-   "quip": "El examen se entrega tarde."
-  },
-  {
-   "n": "Tesla",
-   "m": "us",
-   "c": "US",
-   "tag": "Rompe con SpaceX",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Se desplomó el lunes tras romper las negociaciones para fusionarse con SpaceX, que podría haber sido la mayor fusión de la historia.",
+   "why": "Batió en beneficio (1,18 $ frente a ≈1,00 $), pero cae cerca de un 7 % fuera de hora. El consumo de gama alta sigue sin convencer.",
    "lvl": "Esperar a ver suelo",
    "ev": "—",
-   "quip": "Divorcio antes de la boda."
+   "quip": "Ni el yoga calma a sus accionistas."
+  },
+  {
+   "n": "Merlin Properties",
+   "m": "es",
+   "c": "ES",
+   "tag": "Inmobiliarias antes de la Fed",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Cayó un 1,73 % el martes, junto a Colonial (−1,91 %). Las inmobiliarias son de las más sensibles a los tipos: hoy, la Fed.",
+   "lvl": "Esperar a la Fed",
+   "ev": "Fed hoy 20:00",
+   "quip": "Ladrillo y tipos al alza no casan bien."
+  },
+  {
+   "n": "Iberdrola",
+   "m": "es",
+   "c": "ES",
+   "tag": "Eléctricas a la baja",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Cedió un 1,75 % el martes y deshizo la subida de las eléctricas del lunes. Sector defensivo, pero muy sensible a la subida de los tipos de los bonos.",
+   "lvl": "—",
+   "ev": "Fed hoy 20:00",
+   "quip": "La luz parpadea con los tipos."
+  },
+  {
+   "n": "Amadeus",
+   "m": "es",
+   "c": "ES",
+   "tag": "Sube un 1 %",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Segunda mejor del IBEX el martes (+1,04 %), detrás de Indra, en un día de caídas generales.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Despegue en medio de turbulencias."
   }
  ],
  "events": [
@@ -286,14 +257,14 @@
    "h": "antes de abrir",
    "n": "AutoZone",
    "c": "US",
-   "s": "Recambios de automóvil"
+   "s": "BPA 37,51 $ vs ≈36 $ esperado · aun así cae entre un 4 % y un 5 %"
   },
   {
    "d": "2026-12-08",
    "h": "≈22:00",
    "n": "Synopsys",
    "c": "US",
-   "s": "Software de diseño de chips",
+   "s": "BPA 4,42 $ vs 4,12 $ esperado · sube cerca de un 7 % fuera de hora",
    "hot": true
   },
   {
@@ -301,7 +272,7 @@
    "h": "≈22:00",
    "n": "Lululemon",
    "c": "US",
-   "s": "Ropa deportiva"
+   "s": "BPA 1,18 $ vs ≈1,00 $ esperado · cae cerca de un 7 % fuera de hora"
   },
   {
    "d": "2026-12-09",
@@ -329,5 +300,5 @@
   }
  ],
  "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Oracle presenta el lunes 14. Bandera y siglas: país de la sede.",
- "stocksNote": "Primero, todas las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "stocksNote": "Primero, las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
