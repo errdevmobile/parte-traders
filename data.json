@@ -1,162 +1,128 @@
 {
- "edition": "Jueves 10 dic 2026 · 7:00",
- "editionDate": "2026-12-10",
+ "edition": "Viernes 11 dic 2026 · 7:00",
+ "editionDate": "2026-12-11",
  "draft": "",
  "mood": {
-  "light": "a",
-  "title": "Fed dura, IA más tranquila",
-  "text": "La Fed subió como se esperaba y avisa de más subidas en 2027; el mercado lo encajó sin dramas. Broadcom da un respiro a la IA. Hoy, el IPC dirá si la inflación da tregua."
+  "light": "r",
+  "title": "Inflación tozuda, bolsa a la baja",
+  "text": "La Fed sube tipos y el IPC confirma que la inflación no baja: Wall Street sufre su peor día en semanas. Viernes para no cargar riesgo antes del fin de semana."
  },
  "meme": {
-  "top": "La Fed: «dos subidas más en 2027»",
-  "bottom": "Wall Street: «vale, ¿y Broadcom qué?»",
+  "top": "La Fed el miércoles: «tranquilos, lo tenemos controlado»",
+  "bottom": "El IPC el jueves: 3,7 %",
   "tag": "meme del día",
-  "mood": "a"
+  "mood": "r"
  },
  "meme2": {
-  "top": "IPC a las 14:30",
-  "bottom": "Las prisas, para después",
+  "top": "Viernes después de un −3 %",
+  "bottom": "Cerrar el bróker también es una estrategia",
   "tag": "sabiduría ancestral",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.467,2",
-   "c": 0.35
-  },
-  {
-   "n": "DAX",
-   "v": "25.975,3",
-   "c": 0.84
+   "v": "19.242,7",
+   "c": -1.15
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.210",
-   "c": 0.59
-  },
-  {
-   "n": "CAC 40",
-   "v": "8.375,8",
-   "c": 0.79
+   "v": "6.121,0",
+   "c": -1.44
   },
   {
    "n": "S&P 500",
-   "v": "7.258,1",
-   "c": 0.01
+   "v": "7.046,6",
+   "c": -2.91
   },
   {
    "n": "Nasdaq",
-   "v": "24.063,4",
-   "c": 0.16
+   "v": "23.334,3",
+   "c": -3.03
   },
   {
    "n": "Dow Jones",
-   "v": "50.735,2",
-   "c": -0.01
+   "v": "49.148,6",
+   "c": -3.13
   }
  ],
- "ticksNote": "Cierres del miércoles 9. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del jueves 10. El DAX cayó un 1,43 % y el CAC 40 un 1,37 % (sin nivel de cierre fiable). Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>La Fed sube tipos:</b> +0,25 puntos, hasta el 4,00 %–4,25 %, por unanimidad (12-0), y anticipa otras dos subidas en 2027. Warsh insiste en que la prioridad es la inflación (PCE 3,8 %) y deja la puerta abierta a cambiar el «dot plot» el año que viene.",
-  "<b>Wall Street, en tablas:</b> el S&P 500 llegó a caer un 1,4 % tras la Fed, pero lo recuperó todo y cerró plano (+0,01 %). El Nasdaq sube un 0,16 %.",
-  "<b>Broadcom tranquiliza a la IA:</b> ingresos récord (+97 %) y sube un 3-4 % fuera de hora. Adobe cae un 6 % por una previsión de 2027 floja.",
-  "<b>Europa sube antes de la Fed:</b> IBEX +0,35 % hasta 19.467,2, con la banca y Enagás al frente; Repsol (−3,1 %), la peor. DAX +0,84 %.",
-  "<b>Hoy:</b> IPC de EE. UU. a las 14:30 y Costco tras el cierre."
+  "<b>Golpe en Wall Street:</b> el Dow cae un 3,1 % (−1.587 puntos), el S&P 500 un 2,9 % y el Nasdaq un 3 %. El S&P 500 vuelve a estar un 9,9 % por debajo de máximos.",
+  "<b>La inflación no cede:</b> el IPC de EE. UU. subió un 3,7 % en noviembre, sin cambios respecto a septiembre, un día después de que la Fed subiera tipos.",
+  "<b>Europa, en rojo:</b> IBEX −1,15 % hasta 19.242,7, en mínimos de diciembre. Euro Stoxx 50 −1,44 %, DAX −1,43 % y CAC −1,37 %.",
+  "<b>Costco bate en ventas</b> (+12,7 %) y sube un 0,4 % fuera de hora.",
+  "<b>La semana que viene:</b> Oracle (lunes 14), BCE, Accenture, Micron y Nike (jueves 17)."
  ],
- "quote": "Cuando el banco central dice exactamente lo que se esperaba, el mercado mira a lo siguiente.",
+ "quote": "Cuando la inflación y los tipos suben a la vez, la paciencia vale más que la valentía.",
  "stocks": [
   {
    "n": "Costco",
    "m": "us",
    "c": "US",
-   "earn": "2026-12-10",
-   "tag": "Resultados hoy ≈22:00",
+   "tag": "Bate en ventas",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Presenta tras el IPC del jueves: sus ventas de noviembre y el margen dirán cómo va el consumidor medio.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 10 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "Broadcom",
-   "m": "us",
-   "c": "US",
-   "tag": "Sube tras resultados",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Ingresos récord (+97 %), chips de IA por 22.300 M$ y previsión por encima de lo esperado. Sube un 3-4 % fuera de hora: alivio para la IA tras dos semanas de dudas.",
-   "lvl": "Mantener la subida en la apertura",
-   "ev": "—",
-   "quip": "La IA aprueba con nota."
-  },
-  {
-   "n": "Adobe",
-   "m": "us",
-   "c": "US",
-   "tag": "−6 % fuera de hora",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Batió en el trimestre, pero su previsión de ingresos para 2027 decepcionó. Cae un 6 % fuera de hora, tras perder otro 5,7 % en la sesión.",
-   "lvl": "Esperar a ver suelo",
-   "ev": "—",
-   "quip": "Photoshop no retoca la previsión."
-  },
-  {
-   "n": "Repsol",
-   "m": "es",
-   "c": "ES",
-   "tag": "Cae un 3,1 %",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "La peor del IBEX el miércoles (−3,11 %), con el petróleo cayendo casi un 3 %.",
-   "lvl": "Esperar a que se estabilice el crudo",
-   "ev": "Brent",
-   "quip": "El barril pierde gas."
-  },
-  {
-   "n": "Enagás",
-   "m": "es",
-   "c": "ES",
-   "tag": "Lidera el IBEX",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Encabezó las subidas del miércoles tras mejorar Bank of America con fuerza su valoración. La describe como una «máquina de hacer caja».",
-   "lvl": "Mantener la subida",
-   "ev": "—",
-   "quip": "Gas a todo gas."
-  },
-  {
-   "n": "BBVA",
-   "m": "es",
-   "c": "ES",
-   "tag": "La banca tira",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "La banca empujó al IBEX el miércoles, con BBVA y Santander al alza. Tipos más altos durante más tiempo favorecen sus márgenes.",
+   "why": "Ventas +12,7 % y ventas comparables +11 %. El beneficio por acción (5,66 $) incluye 0,73 $ de extraordinarios; sin ellos, en línea con lo esperado. Sube un 0,4 % fuera de hora tras caer un 1,4 % en la sesión.",
    "lvl": "—",
+   "ev": "—",
+   "quip": "El carro grande sigue lleno."
+  },
+  {
+   "n": "Oracle",
+   "m": "us",
+   "c": "US",
+   "tag": "Resultados el lunes 14",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Presenta el lunes tras el cierre, después de caer más de un 40 % desde sus últimos resultados. El mercado mira su flujo de caja y su exposición a OpenAI.",
+   "lvl": "—",
+   "ev": "Resultados 14 dic · ≈22:00",
+   "quip": "Lunes de examen en la nube."
+  },
+  {
+   "n": "Micron",
+   "m": "us",
+   "c": "US",
+   "tag": "Resultados el jueves 17",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Presenta el jueves tras el cierre. Las memorias para IA son la siguiente gran prueba del sector tras Broadcom, en una semana de fuertes caídas de los chips.",
+   "lvl": "—",
+   "ev": "Resultados 17 dic · ≈22:00",
+   "quip": "Memoria corta en bolsa, memoria larga en IA."
+  },
+  {
+   "n": "Banco Santander",
+   "m": "es",
+   "c": "ES",
+   "tag": "BCE el jueves 17",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "La Fed sube tipos y anticipa más subidas. El jueves decide el BCE: la banca es la más sensible a lo que diga.",
+   "lvl": "Esperar al BCE",
    "ev": "BCE 17 dic",
-   "quip": "Cuando suben los tipos, sonríe el banco."
+   "quip": "Primero Washington, luego Fráncfort."
+  },
+  {
+   "n": "Inditex",
+   "m": "es",
+   "c": "ES",
+   "tag": "El consumo aguanta",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Costco confirma que el consumidor de EE. UU. sigue comprando (+11 % en ventas comparables). Inditex ya vende un 8 % más en noviembre. Valor a vigilar si el mercado se estabiliza.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Las tiendas llenas no entienden de Fed."
   }
  ],
  "events": [
-  {
-   "d": "2026-12-10",
-   "t": "IPC de EE. UU. (noviembre), 14:30",
-   "s": "Clave para la Fed"
-  },
-  {
-   "d": "2026-12-14",
-   "t": "Oracle: resultados (≈22:00)",
-   "s": "Exposición a OpenAI"
-  },
   {
    "d": "2026-12-17",
    "t": "BCE: decisión de tipos",
@@ -230,8 +196,7 @@
    "h": "≈22:00",
    "n": "Synopsys",
    "c": "US",
-   "s": "BPA 4,42 $ vs 4,12 $ esperado · sube cerca de un 7 % fuera de hora",
-   "hot": true
+   "s": "BPA 4,42 $ vs 4,12 $ esperado · sube cerca de un 7 % fuera de hora"
   },
   {
    "d": "2026-12-08",
@@ -245,26 +210,53 @@
    "h": "≈22:00",
    "n": "Broadcom",
    "c": "US",
-   "s": "Ingresos récord de 35.440 M$ (+97 %) y BPA 3,91 $ vs 3,83 $; los chips de IA suman 22.300 M$ · sube un 3-4 % fuera de hora",
-   "hot": true
+   "s": "Ingresos récord de 35.440 M$ (+97 %) y BPA 3,91 $ vs 3,83 $; los chips de IA suman 22.300 M$ · sube un 3-4 % fuera de hora"
   },
   {
    "d": "2026-12-09",
    "h": "≈22:00",
    "n": "Adobe",
    "c": "US",
-   "s": "BPA 6,38 $ e ingresos récord de 6.870 M$, pero previsión de 2027 por debajo de lo esperado · −6 % fuera de hora tras caer otro 5,7 % en la sesión",
-   "hot": true
+   "s": "BPA 6,38 $ e ingresos récord de 6.870 M$, pero previsión de 2027 por debajo de lo esperado · −6 % fuera de hora tras caer otro 5,7 % en la sesión"
   },
   {
    "d": "2026-12-10",
    "h": "≈22:00",
    "n": "Costco",
    "c": "US",
-   "s": "Grandes almacenes",
+   "s": "BPA 5,66 $ (4,93 $ sin extraordinarios, en línea) y ventas de 74.360 M$ (+12,7 %); ventas comparables +11 % · +0,4 % fuera de hora"
+  },
+  {
+   "d": "2026-12-14",
+   "h": "≈22:00",
+   "n": "Oracle",
+   "c": "US",
+   "s": "Nube e IA",
    "hot": true
+  },
+  {
+   "d": "2026-12-17",
+   "h": "antes de abrir",
+   "n": "Accenture",
+   "c": "US",
+   "s": "Consultoría tecnológica"
+  },
+  {
+   "d": "2026-12-17",
+   "h": "≈22:00",
+   "n": "Micron",
+   "c": "US",
+   "s": "Memorias para IA",
+   "hot": true
+  },
+  {
+   "d": "2026-12-17",
+   "h": "≈22:00",
+   "n": "Nike",
+   "c": "US",
+   "s": "Ropa y calzado deportivo"
   }
  ],
- "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Oracle presenta el lunes 14. Bandera y siglas: país de la sede.",
- "stocksNote": "Primero, las empresas que presentan resultados de hoy a viernes (solo Costco). Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Bandera y siglas: país de la sede.",
+ "stocksNote": "Hoy viernes no presenta resultados ninguna gran empresa. El radar va con valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
