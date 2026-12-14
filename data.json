@@ -1,132 +1,208 @@
 {
- "edition": "Viernes 11 dic 2026 · 7:00",
- "editionDate": "2026-12-11",
+ "edition": "Lunes 14 dic 2026 · 7:00",
+ "editionDate": "2026-12-14",
  "draft": "",
  "mood": {
-  "light": "r",
-  "title": "Inflación tozuda, bolsa a la baja",
-  "text": "La Fed sube tipos y el IPC confirma que la inflación no baja: Wall Street sufre su peor día en semanas. Viernes para no cargar riesgo antes del fin de semana."
+  "light": "a",
+  "title": "Semana de BCE y de memorias",
+  "text": "El petróleo baja y da un respiro a la inflación, pero el BCE subirá tipos el jueves. Oracle hoy y Micron el jueves dirán si la IA sigue en pie. Semana para ir paso a paso."
  },
  "meme": {
-  "top": "La Fed el miércoles: «tranquilos, lo tenemos controlado»",
-  "bottom": "El IPC el jueves: 3,7 %",
+  "top": "Petróleo: −6 %",
+  "bottom": "Las aerolíneas: «por fin una buena noticia»",
   "tag": "meme del día",
-  "mood": "r"
+  "mood": "a"
  },
  "meme2": {
-  "top": "Viernes después de un −3 %",
-  "bottom": "Cerrar el bróker también es una estrategia",
+  "top": "BCE el jueves",
+  "bottom": "Tu hipoteca ya lo sabe",
   "tag": "sabiduría ancestral",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.242,7",
-   "c": -1.15
+   "v": "19.042,4",
+   "c": -1.04
   },
   {
-   "n": "Euro Stoxx 50",
-   "v": "6.121,0",
-   "c": -1.44
+   "n": "DAX",
+   "v": "25.315,6",
+   "c": -1.13
+  },
+  {
+   "n": "CAC 40",
+   "v": "8.230,3",
+   "c": -0.37
   },
   {
    "n": "S&P 500",
-   "v": "7.046,6",
-   "c": -2.91
+   "v": "7.066,2",
+   "c": 0.28
   },
   {
    "n": "Nasdaq",
-   "v": "23.334,3",
-   "c": -3.03
+   "v": "23.588,0",
+   "c": 1.09
   },
   {
    "n": "Dow Jones",
-   "v": "49.148,6",
-   "c": -3.13
+   "v": "48.993,9",
+   "c": -0.31
   }
  ],
- "ticksNote": "Cierres del jueves 10. El DAX cayó un 1,43 % y el CAC 40 un 1,37 % (sin nivel de cierre fiable). Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del viernes 11. Euro Stoxx 50: las fuentes no coinciden en el cierre (en torno a −0,8 %). Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Golpe en Wall Street:</b> el Dow cae un 3,1 % (−1.587 puntos), el S&P 500 un 2,9 % y el Nasdaq un 3 %. El S&P 500 vuelve a estar un 9,9 % por debajo de máximos.",
-  "<b>La inflación no cede:</b> el IPC de EE. UU. subió un 3,7 % en noviembre, sin cambios respecto a septiembre, un día después de que la Fed subiera tipos.",
-  "<b>Europa, en rojo:</b> IBEX −1,15 % hasta 19.242,7, en mínimos de diciembre. Euro Stoxx 50 −1,44 %, DAX −1,43 % y CAC −1,37 %.",
-  "<b>Costco bate en ventas</b> (+12,7 %) y sube un 0,4 % fuera de hora.",
-  "<b>La semana que viene:</b> Oracle (lunes 14), BCE, Accenture, Micron y Nike (jueves 17)."
+  "<b>Semana del BCE:</b> el jueves 17 (14:15, hora de España) se espera una subida de 0,25 puntos, hasta el 2,75 %, la tercera del año.",
+  "<b>IBEX −1,04 % el viernes hasta 19.042,4</b> y −2,18 % en la semana. IAG (+3,04 %) lideró y Repsol (−4,21 %) cerró a la cola. Técnicas Reunidas volverá al IBEX en lugar de Acciona Energía.",
+  "<b>El petróleo se hunde:</b> el Brent cae un 6 %, hasta mínimos de cuatro meses. Wall Street se estabilizó: Nasdaq +1,09 %, S&P 500 +0,28 %.",
+  "<b>Hoy, Oracle</b> tras el cierre. El jueves: Accenture, Cintas, Micron y Nike; el miércoles, Lennar.",
+  "<b>Semanas de caídas:</b> el S&P 500 perdió un 3,2 % la semana pasada y el IBEX un 2,2 %, con la Fed subiendo tipos y la inflación en el 3,7 %."
  ],
- "quote": "Cuando la inflación y los tipos suben a la vez, la paciencia vale más que la valentía.",
+ "quote": "En semanas de bancos centrales, el que espera la decisión no se equivoca de lado.",
  "stocks": [
-  {
-   "n": "Costco",
-   "m": "us",
-   "c": "US",
-   "tag": "Bate en ventas",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Ventas +12,7 % y ventas comparables +11 %. El beneficio por acción (5,66 $) incluye 0,73 $ de extraordinarios; sin ellos, en línea con lo esperado. Sube un 0,4 % fuera de hora tras caer un 1,4 % en la sesión.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "El carro grande sigue lleno."
-  },
   {
    "n": "Oracle",
    "m": "us",
    "c": "US",
-   "tag": "Resultados el lunes 14",
+   "earn": "2026-12-14",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Presenta el lunes tras el cierre, después de caer más de un 40 % desde sus últimos resultados. El mercado mira su flujo de caja y su exposición a OpenAI.",
-   "lvl": "—",
+   "why": "Presenta hoy tras el cierre, después de caer más de un 40 % desde sus últimos resultados. El mercado mira su flujo de caja y su dependencia de OpenAI.",
+   "lvl": "Reacción a los resultados",
    "ev": "Resultados 14 dic · ≈22:00",
-   "quip": "Lunes de examen en la nube."
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Lennar",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-16",
+   "tag": "Resultados mié ≈22:00",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Constructora de viviendas: con la Fed subiendo tipos, sus pedidos dirán cuánto frena la vivienda en EE. UU.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 16 dic · ≈22:00",
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Accenture",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-17",
+   "tag": "Resultados jue antes de abrir",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Consultoría: termómetro del gasto de las empresas en tecnología e IA.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 17 dic · antes de abrir",
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "Cintas",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-17",
+   "tag": "Resultados jue antes de abrir",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Uniformes y servicios a empresas; valor caro que se mueve mucho con cualquier sorpresa.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 17 dic · antes de abrir",
+   "quip": "Primero los números, luego la apuesta."
   },
   {
    "n": "Micron",
    "m": "us",
    "c": "US",
-   "tag": "Resultados el jueves 17",
+   "earn": "2026-12-17",
+   "tag": "Resultados jue ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Presenta el jueves tras el cierre. Las memorias para IA son la siguiente gran prueba del sector tras Broadcom, en una semana de fuertes caídas de los chips.",
-   "lvl": "—",
+   "why": "La gran prueba de los chips de la semana: sus memorias son clave para la IA, justo después de que Broadcom tranquilizara al sector.",
+   "lvl": "Reacción a los resultados",
    "ev": "Resultados 17 dic · ≈22:00",
-   "quip": "Memoria corta en bolsa, memoria larga en IA."
+   "quip": "Primero los números, luego la apuesta."
   },
   {
-   "n": "Banco Santander",
-   "m": "es",
-   "c": "ES",
-   "tag": "BCE el jueves 17",
+   "n": "Nike",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-17",
+   "tag": "Resultados jue ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La Fed sube tipos y anticipa más subidas. El jueves decide el BCE: la banca es la más sensible a lo que diga.",
-   "lvl": "Esperar al BCE",
+   "why": "Consumo en plena campaña de Navidad; viene de varios trimestres flojos y el listón está bajo.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 17 dic · ≈22:00",
+   "quip": "Primero los números, luego la apuesta."
+  },
+  {
+   "n": "IAG",
+   "m": "es",
+   "c": "ES",
+   "tag": "El crudo se desploma",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "in",
+   "why": "Fue la mejor del IBEX el viernes (+3,04 %): el Brent cayó un 6 % hasta mínimos de cuatro meses y las aerolíneas lideraron también en Wall Street.",
+   "lvl": "Mantener la subida",
    "ev": "BCE 17 dic",
-   "quip": "Primero Washington, luego Fráncfort."
+   "quip": "Queroseno barato, sonrisas a bordo."
   },
   {
-   "n": "Inditex",
+   "n": "Repsol",
    "m": "es",
    "c": "ES",
-   "tag": "El consumo aguanta",
+   "tag": "Cae un 4,2 %",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "La peor del IBEX el viernes (−4,21 %) con el desplome del petróleo hasta mínimos de cuatro meses.",
+   "lvl": "Esperar a que se estabilice el crudo",
+   "ev": "Brent",
+   "quip": "Mal fin de semana para el barril."
+  },
+  {
+   "n": "Técnicas Reunidas",
+   "m": "es",
+   "c": "ES",
+   "tag": "Entra en el IBEX",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Costco confirma que el consumidor de EE. UU. sigue comprando (+11 % en ventas comparables). Inditex ya vende un 8 % más en noviembre. Valor a vigilar si el mercado se estabiliza.",
+   "why": "Volverá al IBEX 35 en sustitución de Acciona Energía, según la revisión del índice conocida el jueves. Las entradas suelen atraer compras de fondos indexados.",
    "lvl": "—",
-   "ev": "—",
-   "quip": "Las tiendas llenas no entienden de Fed."
+   "ev": "Revisión del IBEX",
+   "quip": "Vuelta a la primera división."
+  },
+  {
+   "n": "Delta Air Lines",
+   "m": "us",
+   "c": "US",
+   "tag": "Aerolíneas al alza",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Las aerolíneas lideraron Wall Street el viernes con la caída del petróleo; el combustible es su mayor coste.",
+   "lvl": "—",
+   "ev": "Brent",
+   "quip": "Despegue con el depósito barato."
   }
  ],
  "events": [
   {
    "d": "2026-12-17",
-   "t": "BCE: decisión de tipos",
-   "s": "Posible subida a 2,75%"
+   "t": "BCE: decisión de tipos (14:15)",
+   "s": "Se espera +0,25 pts, hasta el 2,75 %"
   }
  ],
  "fundPlan": [
@@ -185,48 +261,6 @@
  ],
  "earnings": [
   {
-   "d": "2026-12-08",
-   "h": "antes de abrir",
-   "n": "AutoZone",
-   "c": "US",
-   "s": "BPA 37,51 $ vs ≈36 $ esperado · aun así cae entre un 4 % y un 5 %"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "≈22:00",
-   "n": "Synopsys",
-   "c": "US",
-   "s": "BPA 4,42 $ vs 4,12 $ esperado · sube cerca de un 7 % fuera de hora"
-  },
-  {
-   "d": "2026-12-08",
-   "h": "≈22:00",
-   "n": "Lululemon",
-   "c": "US",
-   "s": "BPA 1,18 $ vs ≈1,00 $ esperado · cae cerca de un 7 % fuera de hora"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "≈22:00",
-   "n": "Broadcom",
-   "c": "US",
-   "s": "Ingresos récord de 35.440 M$ (+97 %) y BPA 3,91 $ vs 3,83 $; los chips de IA suman 22.300 M$ · sube un 3-4 % fuera de hora"
-  },
-  {
-   "d": "2026-12-09",
-   "h": "≈22:00",
-   "n": "Adobe",
-   "c": "US",
-   "s": "BPA 6,38 $ e ingresos récord de 6.870 M$, pero previsión de 2027 por debajo de lo esperado · −6 % fuera de hora tras caer otro 5,7 % en la sesión"
-  },
-  {
-   "d": "2026-12-10",
-   "h": "≈22:00",
-   "n": "Costco",
-   "c": "US",
-   "s": "BPA 5,66 $ (4,93 $ sin extraordinarios, en línea) y ventas de 74.360 M$ (+12,7 %); ventas comparables +11 % · +0,4 % fuera de hora"
-  },
-  {
    "d": "2026-12-14",
    "h": "≈22:00",
    "n": "Oracle",
@@ -235,11 +269,25 @@
    "hot": true
   },
   {
+   "d": "2026-12-16",
+   "h": "≈22:00",
+   "n": "Lennar",
+   "c": "US",
+   "s": "Construcción de viviendas"
+  },
+  {
    "d": "2026-12-17",
    "h": "antes de abrir",
    "n": "Accenture",
    "c": "US",
    "s": "Consultoría tecnológica"
+  },
+  {
+   "d": "2026-12-17",
+   "h": "antes de abrir",
+   "n": "Cintas",
+   "c": "US",
+   "s": "Servicios a empresas"
   },
   {
    "d": "2026-12-17",
@@ -254,9 +302,10 @@
    "h": "≈22:00",
    "n": "Nike",
    "c": "US",
-   "s": "Ropa y calzado deportivo"
+   "s": "Ropa y calzado deportivo",
+   "hot": true
   }
  ],
- "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. Bandera y siglas: país de la sede.",
- "stocksNote": "Hoy viernes no presenta resultados ninguna gran empresa. El radar va con valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. FedEx no presenta en diciembre: ha cambiado su año fiscal. Bandera y siglas: país de la sede.",
+ "stocksNote": "Primero, todas las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
