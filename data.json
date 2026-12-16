@@ -1,72 +1,67 @@
 {
- "edition": "Martes 15 dic 2026 · 7:00",
- "editionDate": "2026-12-15",
+ "edition": "Miércoles 16 dic 2026 · 7:00",
+ "editionDate": "2026-12-16",
  "draft": "",
  "mood": {
-  "light": "a",
-  "title": "La nube de Oracle frente a la banca",
-  "text": "Oracle da un respiro a la IA, pero la banca arrastra a Wall Street por miedo a los tipos altos. Con el BCE el jueves, el mercado prefiere no arriesgar."
+  "light": "r",
+  "title": "Rojo antes del BCE",
+  "text": "Segunda caída seguida en Wall Street y el IBEX pierde los 19.000. Solo Oracle se salva. Mañana decide el BCE: prudencia."
  },
  "meme": {
-  "top": "Oracle: nube +146 %",
-  "bottom": "Los bancos: «¿y lo nuestro qué?»",
+  "top": "Oracle: +9,86 %",
+  "bottom": "El resto del mercado: «enhorabuena, supongo»",
   "tag": "meme del día",
-  "mood": "a"
+  "mood": "r"
  },
  "meme2": {
-  "top": "BCE el jueves",
-  "bottom": "Hasta entonces, manos quietas",
-  "tag": "sabiduría ancestral",
-  "mood": "a"
+  "top": "El IBEX mirando los 19.000",
+  "bottom": "Desde abajo",
+  "tag": "nostalgia",
+  "mood": "r"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.018,4",
-   "c": -0.13
-  },
-  {
-   "n": "DAX",
-   "v": "25.358,3",
-   "c": 0.17
+   "v": "18.878,3",
+   "c": -0.74
   },
   {
    "n": "CAC 40",
-   "v": "8.216,1",
-   "c": -0.17
+   "v": "8.124,0",
+   "c": -1.12
   },
   {
    "n": "S&P 500",
-   "v": "6.984,6",
-   "c": -1.15
+   "v": "6.893,5",
+   "c": -1.3
   },
   {
    "n": "Nasdaq",
-   "v": "23.308,8",
-   "c": -1.18
+   "v": "23.106,4",
+   "c": -0.87
   },
   {
    "n": "Dow Jones",
-   "v": "48.499,6",
-   "c": -1.01
+   "v": "47.713,5",
+   "c": -1.62
   }
  ],
- "ticksNote": "Cierres del lunes 14. Euro Stoxx 50 omitido: las fuentes no coinciden. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del martes 15. DAX y Euro Stoxx 50 omitidos: las fuentes no coinciden. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Oracle tranquiliza:</b> ingresos +38 %, la infraestructura en la nube crece un 146 % y mejora la previsión. Sube entre un 3 % y un 5 % fuera de hora.",
-  "<b>Wall Street vuelve a caer:</b> el S&P 500 pierde un 1,15 % y cierra por debajo de 7.000; la banca, la más castigada por el temor a los tipos altos.",
-  "<b>IBEX −0,13 % hasta 19.018,4</b> antes del BCE. Telefónica (+2,28 %), Solaria e Iberdrola, al alza; Indra, a la cola.",
-  "<b>Jueves 17, día clave:</b> BCE (14:15, se espera +0,25 pts hasta el 2,75 %), Accenture, Cintas, Micron y Nike. El miércoles, Lennar; el viernes, Darden y Carnival.",
-  "<b>Europa, mixta:</b> DAX +0,17 %, CAC −0,17 %."
+  "<b>Wall Street encadena caídas:</b> el S&P 500 pierde un 1,30 % y el Dow, un 1,62 %, con lo que borra lo ganado en 2026. Pesan las dudas sobre la IA, la inflación y los tipos.",
+  "<b>Oracle va a contracorriente:</b> cierra con +9,86 % tras sus resultados.",
+  "<b>IBEX −0,74 %, por debajo de los 19.000 (18.878,3):</b> la banca, a la cola. Unicaja −4,73 % (ex-dividendo), Bankinter, CaixaBank y BBVA, más de un 2 % abajo.",
+  "<b>BCE mañana (14:15):</b> el mercado da casi por hecha una subida de 0,25 pts hasta el 2,75 %.",
+  "<b>Resultados:</b> hoy Lennar (≈22:00); mañana Accenture, Cintas, Micron y Nike; el viernes, Darden y Carnival."
  ],
- "quote": "Un buen resultado no cambia la marea, pero sí el barco que eliges.",
+ "quote": "El mercado sube por la escalera y baja por el ascensor.",
  "stocks": [
   {
    "n": "Lennar",
    "m": "us",
    "c": "US",
    "earn": "2026-12-16",
-   "tag": "Resultados mié ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -163,60 +158,60 @@
    "n": "Oracle",
    "m": "us",
    "c": "US",
-   "tag": "Sube tras resultados",
+   "tag": "+9,86 % tras resultados",
    "p": "—",
    "v15": "wait",
    "v1m": "in",
-   "why": "Batió en ingresos (22.090 M$, +38 %) y beneficio (2,04 $), con la infraestructura en la nube creciendo un 146 % y mejor previsión. Sube entre un 3 % y un 5 % fuera de hora, tras caer cerca de la mitad en el año.",
-   "lvl": "Mantener la subida en la apertura",
+   "why": "Cerró el martes con una subida del 9,86 % tras batir previsiones y mejorar su guía, en un día en que Wall Street cayó. Aun así, en 2026 pierde más del 40 %.",
+   "lvl": "Ver si aguanta tras el subidón",
    "ev": "—",
-   "quip": "La nube vuelve a llover dinero."
+   "quip": "Un día verde en un año muy rojo."
   },
   {
-   "n": "JPMorgan",
+   "n": "Nvidia",
    "m": "us",
    "c": "US",
-   "tag": "La banca pesa",
+   "tag": "Pesa la IA",
    "p": "—",
    "v15": "no",
    "v1m": "wait",
-   "why": "Los bancos fueron de los que más lastraron a Wall Street el lunes, por el temor a que los tipos altos frenen la economía. JPMorgan está casi un 19 % por debajo de su máximo de agosto.",
-   "lvl": "Esperar a ver suelo",
-   "ev": "—",
-   "quip": "Tipos altos: buenos para el margen, malos para el crédito."
+   "why": "Entre las tecnológicas que más lastraron a Wall Street el martes, con dudas sobre los beneficios de la IA, la inflación y los tipos. El Dow ya borra lo ganado en el año.",
+   "lvl": "Esperar a Micron (jueves)",
+   "ev": "Micron 17 dic",
+   "quip": "Ni el chip más rápido escapa del miedo."
   },
   {
-   "n": "Telefónica",
+   "n": "BBVA",
    "m": "es",
    "c": "ES",
-   "tag": "Lidera el IBEX",
+   "tag": "La banca lidera las caídas",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "La banca fue lo peor del IBEX el martes: BBVA −2,08 %, CaixaBank −2,46 % y Bankinter −2,5 %. El BCE del jueves, con subida casi descontada, es su próxima prueba.",
+   "lvl": "Esperar al BCE",
+   "ev": "BCE 17 dic · 14:15",
+   "quip": "Tipos arriba, bancos abajo: el mundo al revés."
+  },
+  {
+   "n": "Unicaja",
+   "m": "es",
+   "c": "ES",
+   "tag": "Ex-dividendo",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La mejor del IBEX el lunes (+2,28 %), seguida de Solaria (+1,97 %) e Iberdrola (+1,17 %): el dinero busca valores defensivos antes del BCE.",
+   "why": "La que más cayó del IBEX el martes (−4,73 %), en parte por descontar el dividendo, no solo por la banca.",
    "lvl": "—",
-   "ev": "BCE 17 dic",
-   "quip": "Cuando todo tiembla, se llama a la teleco."
-  },
-  {
-   "n": "Indra",
-   "m": "es",
-   "c": "ES",
-   "tag": "Lidera las caídas",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Fue la que más cayó del IBEX el lunes, tras semanas liderando las subidas. Recogida de beneficios en defensa.",
-   "lvl": "Esperar a ver suelo",
    "ev": "—",
-   "quip": "Hasta los tanques necesitan repostar."
+   "quip": "Parte de la caída ya está en tu cuenta (si eras accionista)."
   }
  ],
  "events": [
   {
    "d": "2026-12-17",
    "t": "BCE: decisión de tipos (14:15)",
-   "s": "Se espera +0,25 pts, hasta el 2,75 %"
+   "s": "Subida de 0,25 pts hasta el 2,75 %, casi descontada por el mercado"
   }
  ],
  "fundPlan": [
@@ -279,7 +274,7 @@
    "h": "≈22:00",
    "n": "Oracle",
    "c": "US",
-   "s": "BPA 2,04 $ vs 1,89 $ e ingresos de 22.090 M$ (+38 %); la nube crece un 80 % y la infraestructura cloud un 146 % · sube un 3-5 % fuera de hora",
+   "s": "BPA 2,04 $ vs 1,89 $ e ingresos de 22.090 M$ (+38 %); nube +80 % · el martes cerró con +9,86 %",
    "hot": true
   },
   {
