@@ -1,81 +1,72 @@
 {
- "edition": "Miércoles 16 dic 2026 · 7:00",
- "editionDate": "2026-12-16",
+ "edition": "Jueves 17 dic 2026 · 7:00",
+ "editionDate": "2026-12-17",
  "draft": "",
  "mood": {
-  "light": "r",
-  "title": "Rojo antes del BCE",
-  "text": "Segunda caída seguida en Wall Street y el IBEX pierde los 19.000. Solo Oracle se salva. Mañana decide el BCE: prudencia."
+  "light": "a",
+  "title": "Día de BCE",
+  "text": "Europa llega con cinco caídas seguidas y Wall Street rebota con la tecnología. A las 14:15 decide el BCE y por la noche hablan Micron y Nike: jornada para ir con cuidado."
  },
  "meme": {
-  "top": "Oracle: +9,86 %",
-  "bottom": "El resto del mercado: «enhorabuena, supongo»",
+  "top": "Lagarde a las 14:15",
+  "bottom": "Todo el IBEX conteniendo la respiración",
   "tag": "meme del día",
-  "mood": "r"
+  "mood": "a"
  },
  "meme2": {
-  "top": "El IBEX mirando los 19.000",
-  "bottom": "Desde abajo",
-  "tag": "nostalgia",
-  "mood": "r"
+  "top": "Wall Street: rebote",
+  "bottom": "Europa: «¿y a mí quién me rebota?»",
+  "tag": "envidia transatlántica",
+  "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "18.878,3",
-   "c": -0.74
+   "v": "18.643,8",
+   "c": -1.24
+  },
+  {
+   "n": "DAX",
+   "v": "24.823,4",
+   "c": -1.27
   },
   {
    "n": "CAC 40",
-   "v": "8.124,0",
-   "c": -1.12
+   "v": "8.013,0",
+   "c": -1.37
   },
   {
    "n": "S&P 500",
-   "v": "6.893,5",
-   "c": -1.3
+   "v": "6.974,1",
+   "c": 1.17
   },
   {
    "n": "Nasdaq",
-   "v": "23.106,4",
-   "c": -0.87
+   "v": "23.448,5",
+   "c": 1.48
   },
   {
    "n": "Dow Jones",
-   "v": "47.713,5",
-   "c": -1.62
+   "v": "47.916,4",
+   "c": 0.43
   }
  ],
- "ticksNote": "Cierres del martes 15. DAX y Euro Stoxx 50 omitidos: las fuentes no coinciden. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del miércoles 16. Euro Stoxx 50 omitido: las fuentes no coinciden. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Wall Street encadena caídas:</b> el S&P 500 pierde un 1,30 % y el Dow, un 1,62 %, con lo que borra lo ganado en 2026. Pesan las dudas sobre la IA, la inflación y los tipos.",
-  "<b>Oracle va a contracorriente:</b> cierra con +9,86 % tras sus resultados.",
-  "<b>IBEX −0,74 %, por debajo de los 19.000 (18.878,3):</b> la banca, a la cola. Unicaja −4,73 % (ex-dividendo), Bankinter, CaixaBank y BBVA, más de un 2 % abajo.",
-  "<b>BCE mañana (14:15):</b> el mercado da casi por hecha una subida de 0,25 pts hasta el 2,75 %.",
-  "<b>Resultados:</b> hoy Lennar (≈22:00); mañana Accenture, Cintas, Micron y Nike; el viernes, Darden y Carnival."
+  "<b>BCE HOY (14:15):</b> el mercado da casi por hecha una subida de 0,25 pts hasta el 2,75 %. Lo importante será el tono de Lagarde y las nuevas previsiones.",
+  "<b>IBEX −1,24 %, hasta 18.643,8:</b> quinta caída seguida. Europa, en rojo: DAX −1,27 %, CAC −1,37 %.",
+  "<b>Wall Street rebota:</b> el S&P 500 sube un 1,17 % y el Nasdaq un 1,48 %, con Micron y Nvidia al frente. Las aerolíneas caen por la subida del crudo.",
+  "<b>Lennar se estrella:</b> falla en beneficio e ingresos y cae entre un 8 % y un 9 % fuera de hora.",
+  "<b>Resultados hoy:</b> Accenture y Cintas antes de abrir; Micron y Nike hacia las 22:00. Mañana, Darden y Carnival."
  ],
- "quote": "El mercado sube por la escalera y baja por el ascensor.",
+ "quote": "El día del banco central, la mejor operación suele ser la paciencia.",
  "stocks": [
-  {
-   "n": "Lennar",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-16",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Constructora de viviendas: con la Fed subiendo tipos, sus pedidos dirán cuánto frena la vivienda en EE. UU.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 16 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
   {
    "n": "Accenture",
    "m": "us",
    "c": "US",
    "earn": "2026-12-17",
-   "tag": "Resultados jue antes de abrir",
+   "tag": "Resultados hoy antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -89,7 +80,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-17",
-   "tag": "Resultados jue antes de abrir",
+   "tag": "Resultados hoy antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -103,7 +94,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-17",
-   "tag": "Resultados jue ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -117,7 +108,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-17",
-   "tag": "Resultados jue ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -155,62 +146,62 @@
    "quip": "Viento de cola con el crudo a la baja."
   },
   {
-   "n": "Oracle",
+   "n": "Lennar",
    "m": "us",
    "c": "US",
-   "tag": "+9,86 % tras resultados",
+   "tag": "Se hunde tras resultados",
    "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Cerró el martes con una subida del 9,86 % tras batir previsiones y mejorar su guía, en un día en que Wall Street cayó. Aun así, en 2026 pierde más del 40 %.",
-   "lvl": "Ver si aguanta tras el subidón",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Falló de lleno: BPA ajustado de 0,79 $ frente a ~1,41 $ esperado, ingresos −18 % y pedidos −20 %. Culpa a las hipotecas caras y la inflación. Cae entre un 8 % y un 9 % fuera de hora.",
+   "lvl": "Esperar a ver suelo",
    "ev": "—",
-   "quip": "Un día verde en un año muy rojo."
+   "quip": "La casa, mejor alquilada… o sin comprar sus acciones."
   },
   {
-   "n": "Nvidia",
+   "n": "Apple",
    "m": "us",
    "c": "US",
-   "tag": "Pesa la IA",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Entre las tecnológicas que más lastraron a Wall Street el martes, con dudas sobre los beneficios de la IA, la inflación y los tipos. El Dow ya borra lo ganado en el año.",
-   "lvl": "Esperar a Micron (jueves)",
-   "ev": "Micron 17 dic",
-   "quip": "Ni el chip más rápido escapa del miedo."
-  },
-  {
-   "n": "BBVA",
-   "m": "es",
-   "c": "ES",
-   "tag": "La banca lidera las caídas",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "La banca fue lo peor del IBEX el martes: BBVA −2,08 %, CaixaBank −2,46 % y Bankinter −2,5 %. El BCE del jueves, con subida casi descontada, es su próxima prueba.",
-   "lvl": "Esperar al BCE",
-   "ev": "BCE 17 dic · 14:15",
-   "quip": "Tipos arriba, bancos abajo: el mundo al revés."
-  },
-  {
-   "n": "Unicaja",
-   "m": "es",
-   "c": "ES",
-   "tag": "Ex-dividendo",
+   "tag": "Acuerdo con Micron",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La que más cayó del IBEX el martes (−4,73 %), en parte por descontar el dividendo, no solo por la banca.",
+   "why": "Cierra con Micron un acuerdo de unos 8.000 M$ para fabricar memoria; la noticia animó el rebote de la tecnología el miércoles.",
+   "lvl": "—",
+   "ev": "Micron resultados hoy ≈22:00",
+   "quip": "Más memoria para no olvidar el rebote."
+  },
+  {
+   "n": "Repsol",
+   "m": "es",
+   "c": "ES",
+   "tag": "El crudo rebota",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "El Brent subió cerca de un 3 % el miércoles. Puede sostener a las petroleras en un IBEX que encadena cinco caídas.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Parte de la caída ya está en tu cuenta (si eras accionista)."
+   "quip": "Cuando el barril sube, Repsol respira."
+  },
+  {
+   "n": "IAG",
+   "m": "es",
+   "c": "ES",
+   "tag": "Ojo al crudo",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Las aerolíneas cayeron en Wall Street el miércoles por la subida del petróleo. Vigilar el contagio a IAG en la apertura.",
+   "lvl": "Esperar",
+   "ev": "—",
+   "quip": "El queroseno no perdona."
   }
  ],
  "events": [
   {
    "d": "2026-12-17",
-   "t": "BCE: decisión de tipos (14:15)",
+   "t": "BCE: decisión de tipos HOY (14:15)",
    "s": "Subida de 0,25 pts hasta el 2,75 %, casi descontada por el mercado"
   }
  ],
@@ -282,7 +273,7 @@
    "h": "≈22:00",
    "n": "Lennar",
    "c": "US",
-   "s": "Construcción de viviendas"
+   "s": "BPA ajustado 0,79 $ frente a ~1,41 $ esperado; ingresos de 7.650 M$ (−18 %) y pedidos −20 % · cae un 8-9 % fuera de hora"
   },
   {
    "d": "2026-12-17",
