@@ -1,134 +1,83 @@
 {
- "edition": "Jueves 17 dic 2026 · 7:00",
- "editionDate": "2026-12-17",
+ "edition": "Viernes 18 dic 2026 · 7:00",
+ "editionDate": "2026-12-18",
  "draft": "",
  "mood": {
-  "light": "a",
-  "title": "Día de BCE",
-  "text": "Europa llega con cinco caídas seguidas y Wall Street rebota con la tecnología. A las 14:15 decide el BCE y por la noche hablan Micron y Nike: jornada para ir con cuidado."
+  "light": "g",
+  "title": "Viernes de rebote",
+  "text": "Europa corta la racha bajista tras un BCE sin sorpresas y Wall Street vive su segundo mejor día del año. Ojo: Micron enfría el Nasdaq en los futuros."
  },
  "meme": {
-  "top": "Lagarde a las 14:15",
-  "bottom": "Todo el IBEX conteniendo la respiración",
+  "top": "Lagarde sube tipos",
+  "bottom": "El IBEX: «vale, pero yo subo más»",
   "tag": "meme del día",
-  "mood": "a"
+  "mood": "g"
  },
  "meme2": {
-  "top": "Wall Street: rebote",
-  "bottom": "Europa: «¿y a mí quién me rebota?»",
-  "tag": "envidia transatlántica",
-  "mood": "a"
+  "top": "Micron: resultados récord",
+  "bottom": "El mercado: «sí, pero ¿y mañana?»",
+  "tag": "nunca es suficiente",
+  "mood": "g"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "18.643,8",
-   "c": -1.24
+   "v": "18.838,2",
+   "c": 1.04
   },
   {
    "n": "DAX",
-   "v": "24.823,4",
-   "c": -1.27
+   "v": "25.175,5",
+   "c": 1.42
+  },
+  {
+   "n": "Euro Stoxx 50",
+   "v": "6.051,3",
+   "c": 1.72
   },
   {
    "n": "CAC 40",
-   "v": "8.013,0",
-   "c": -1.37
+   "v": "8.074,5",
+   "c": 0.77
   },
   {
    "n": "S&P 500",
-   "v": "6.974,1",
-   "c": 1.17
+   "v": "7.196,6",
+   "c": 3.19
   },
   {
    "n": "Nasdaq",
-   "v": "23.448,5",
-   "c": 1.48
+   "v": "24.420,2",
+   "c": 4.14
   },
   {
    "n": "Dow Jones",
-   "v": "47.916,4",
-   "c": 0.43
+   "v": "48.973,8",
+   "c": 2.21
   }
  ],
- "ticksNote": "Cierres del miércoles 16. Euro Stoxx 50 omitido: las fuentes no coinciden. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del jueves 17. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>BCE HOY (14:15):</b> el mercado da casi por hecha una subida de 0,25 pts hasta el 2,75 %. Lo importante será el tono de Lagarde y las nuevas previsiones.",
-  "<b>IBEX −1,24 %, hasta 18.643,8:</b> quinta caída seguida. Europa, en rojo: DAX −1,27 %, CAC −1,37 %.",
-  "<b>Wall Street rebota:</b> el S&P 500 sube un 1,17 % y el Nasdaq un 1,48 %, con Micron y Nvidia al frente. Las aerolíneas caen por la subida del crudo.",
-  "<b>Lennar se estrella:</b> falla en beneficio e ingresos y cae entre un 8 % y un 9 % fuera de hora.",
-  "<b>Resultados hoy:</b> Accenture y Cintas antes de abrir; Micron y Nike hacia las 22:00. Mañana, Darden y Carnival."
+  "<b>El BCE sube los tipos 0,25 pts, hasta el 2,75 %</b>, como se esperaba. El Banco de Inglaterra sorprendió manteniéndolos.",
+  "<b>Rebote general:</b> el IBEX sube un 1,04 % (18.838,2) y corta cinco caídas seguidas; Euro Stoxx 50 +1,72 % y DAX +1,42 %.",
+  "<b>Wall Street se dispara:</b> el S&P 500 sube un 3,19 % y el Nasdaq un 4,14 %, empujados por la IA y los chips.",
+  "<b>Micron bate todos los récords… y cae fuera de hora</b> (en torno a −6 %). Nike recorta ventas un 11 % y cede cerca de un 2 %.",
+  "<b>Resultados hoy:</b> Darden (≈13:00) y Carnival (antes de la apertura; llamada a las 16:00)."
  ],
- "quote": "El día del banco central, la mejor operación suele ser la paciencia.",
+ "quote": "Las semanas no se juzgan por sus martes, sino por sus viernes.",
  "stocks": [
-  {
-   "n": "Accenture",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-17",
-   "tag": "Resultados hoy antes de abrir",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Consultoría: termómetro del gasto de las empresas en tecnología e IA.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 17 dic · antes de abrir",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "Cintas",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-17",
-   "tag": "Resultados hoy antes de abrir",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Uniformes y servicios a empresas; valor caro que se mueve mucho con cualquier sorpresa.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 17 dic · antes de abrir",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "Micron",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-17",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "La gran prueba de los chips de la semana: sus memorias son clave para la IA, justo después de que Broadcom tranquilizara al sector.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 17 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
-  {
-   "n": "Nike",
-   "m": "us",
-   "c": "US",
-   "earn": "2026-12-17",
-   "tag": "Resultados hoy ≈22:00",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Consumo en plena campaña de Navidad; viene de varios trimestres flojos y el listón está bajo.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados 17 dic · ≈22:00",
-   "quip": "Primero los números, luego la apuesta."
-  },
   {
    "n": "Darden Restaurants",
    "m": "us",
    "c": "US",
    "earn": "2026-12-18",
-   "tag": "Resultados vie antes de abrir",
+   "tag": "Resultados hoy ≈13:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
    "why": "Dueña de Olive Garden. Llega a resultados tras subir con fuerza desde su último informe: el listón está alto.",
    "lvl": "Reacción a los resultados",
-   "ev": "Resultados 18 dic · antes de abrir",
+   "ev": "Resultados hoy ≈13:00",
    "quip": "Pasta y previsiones en el mismo plato."
   },
   {
@@ -136,75 +85,69 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-18",
-   "tag": "Resultados vie antes de abrir",
+   "tag": "Resultados hoy antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
    "why": "Cruceros: la caída del petróleo abarata su combustible y el mercado espera buenas reservas para 2027.",
    "lvl": "Reacción a los resultados",
-   "ev": "Resultados 18 dic · antes de abrir",
+   "ev": "Resultados hoy · llamada a las 16:00",
    "quip": "Viento de cola con el crudo a la baja."
   },
   {
-   "n": "Lennar",
+   "n": "Micron",
    "m": "us",
    "c": "US",
-   "tag": "Se hunde tras resultados",
+   "tag": "Récord… y cae fuera de hora",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "in",
+   "why": "Bate en todo (ingresos +366 % y BPA de 39,93 $) y mejora su previsión, pero cae en torno a un 6 % fuera de hora tras subir un 7,2 % en la sesión: recogida de beneficios y miedo al ciclo de la memoria.",
+   "lvl": "Ver la apertura",
+   "ev": "—",
+   "quip": "Hasta el alumno de matrícula recibe abucheos."
+  },
+  {
+   "n": "Nike",
+   "m": "us",
+   "c": "US",
+   "tag": "Ventas −11 %",
    "p": "—",
    "v15": "no",
    "v1m": "wait",
-   "why": "Falló de lleno: BPA ajustado de 0,79 $ frente a ~1,41 $ esperado, ingresos −18 % y pedidos −20 %. Culpa a las hipotecas caras y la inflación. Cae entre un 8 % y un 9 % fuera de hora.",
+   "why": "Ingresos de 11.020 M$, un 11 % menos, y BPA de 0,37 $, justo por debajo de lo esperado. Cae cerca de un 2 % fuera de hora.",
    "lvl": "Esperar a ver suelo",
    "ev": "—",
-   "quip": "La casa, mejor alquilada… o sin comprar sus acciones."
+   "quip": "Just don't… todavía."
   },
   {
-   "n": "Apple",
-   "m": "us",
-   "c": "US",
-   "tag": "Acuerdo con Micron",
+   "n": "Merlin Properties",
+   "m": "es",
+   "c": "ES",
+   "tag": "Lideró el rebote",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Cierra con Micron un acuerdo de unos 8.000 M$ para fabricar memoria; la noticia animó el rebote de la tecnología el miércoles.",
+   "why": "La que más subió del IBEX el jueves (+3,93 %), seguida de Rovi, Repsol y ACS, en el rebote que cortó cinco caídas seguidas.",
    "lvl": "—",
-   "ev": "Micron resultados hoy ≈22:00",
-   "quip": "Más memoria para no olvidar el rebote."
+   "ev": "—",
+   "quip": "El ladrillo también rebota."
   },
   {
-   "n": "Repsol",
+   "n": "Acciona",
    "m": "es",
    "c": "ES",
-   "tag": "El crudo rebota",
+   "tag": "Cae con la fusión de fondo",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "El Brent subió cerca de un 3 % el miércoles. Puede sostener a las petroleras en un IBEX que encadena cinco caídas.",
+   "why": "Acciona y su filial energética cayeron cerca de un 4 % el jueves, con su fusión como telón de fondo. Vigilar novedades.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Cuando el barril sube, Repsol respira."
-  },
-  {
-   "n": "IAG",
-   "m": "es",
-   "c": "ES",
-   "tag": "Ojo al crudo",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Las aerolíneas cayeron en Wall Street el miércoles por la subida del petróleo. Vigilar el contagio a IAG en la apertura.",
-   "lvl": "Esperar",
-   "ev": "—",
-   "quip": "El queroseno no perdona."
+   "quip": "Juntas, pero no revueltas… de momento."
   }
  ],
- "events": [
-  {
-   "d": "2026-12-17",
-   "t": "BCE: decisión de tipos HOY (14:15)",
-   "s": "Subida de 0,25 pts hasta el 2,75 %, casi descontada por el mercado"
-  }
- ],
+ "events": [],
  "fundPlan": [
   {
    "b": "MSCI World (fondo)",
@@ -280,21 +223,21 @@
    "h": "antes de abrir",
    "n": "Accenture",
    "c": "US",
-   "s": "Consultoría tecnológica"
+   "s": "Ya publicado · resumen y reacción por confirmar (sin dos fuentes coincidentes)"
   },
   {
    "d": "2026-12-17",
    "h": "antes de abrir",
    "n": "Cintas",
    "c": "US",
-   "s": "Servicios a empresas"
+   "s": "BPA ajustado 1,41 $ vs ~1,36 $; ventas de 3.066 M$ (+9,5 %) y mejora su previsión anual · subió en la sesión"
   },
   {
    "d": "2026-12-17",
    "h": "≈22:00",
    "n": "Micron",
    "c": "US",
-   "s": "Memorias para IA",
+   "s": "Ingresos récord de 63.610 M$ (+366 %) y BPA ajustado de 39,93 $ vs 38,34 $ · tras subir un 7,2 % en la sesión, cae en torno a un 6 % fuera de hora",
    "hot": true
   },
   {
@@ -302,24 +245,24 @@
    "h": "≈22:00",
    "n": "Nike",
    "c": "US",
-   "s": "Ropa y calzado deportivo",
+   "s": "Ingresos de 11.020 M$ (−11 %) y BPA de 0,37 $, un céntimo por debajo de lo esperado · cae cerca de un 2 % fuera de hora",
    "hot": true
   },
   {
    "d": "2026-12-18",
-   "h": "antes de abrir",
+   "h": "≈13:00",
    "n": "Darden Restaurants",
    "c": "US",
    "s": "Restaurantes (Olive Garden)"
   },
   {
    "d": "2026-12-18",
-   "h": "antes de abrir",
+   "h": "antes de abrir (llamada 16:00)",
    "n": "Carnival",
    "c": "US",
    "s": "Cruceros"
   }
  ],
  "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. FedEx no presenta en diciembre: ha cambiado su año fiscal. Bandera y siglas: país de la sede.",
- "stocksNote": "Primero, todas las empresas que presentan resultados de hoy a viernes. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "stocksNote": "Primero, las empresas que presentan resultados hoy. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
