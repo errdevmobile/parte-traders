@@ -1,153 +1,144 @@
 {
- "edition": "Viernes 18 dic 2026 · 7:00",
- "editionDate": "2026-12-18",
+ "edition": "Lunes 21 dic 2026 · 7:00",
+ "editionDate": "2026-12-21",
  "draft": "",
  "mood": {
   "light": "g",
-  "title": "Viernes de rebote",
-  "text": "Europa corta la racha bajista tras un BCE sin sorpresas y Wall Street vive su segundo mejor día del año. Ojo: Micron enfría el Nasdaq en los futuros."
+  "title": "Semana de turrón",
+  "text": "Wall Street llega en racha y el IBEX vuelve a los 19.000. Semana corta y con poco volumen: más fácil que haya tirones raros."
  },
  "meme": {
-  "top": "Lagarde sube tipos",
-  "bottom": "El IBEX: «vale, pero yo subo más»",
+  "top": "El mercado en Navidad",
+  "bottom": "Medio día en la oficina y el resto, turrón",
   "tag": "meme del día",
   "mood": "g"
  },
  "meme2": {
-  "top": "Micron: resultados récord",
-  "bottom": "El mercado: «sí, pero ¿y mañana?»",
-  "tag": "nunca es suficiente",
+  "top": "Carnival: dividendo +33 %",
+  "bottom": "Los accionistas ya buscan camarote",
+  "tag": "todos a bordo",
   "mood": "g"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "18.838,2",
-   "c": 1.04
-  },
-  {
-   "n": "DAX",
-   "v": "25.175,5",
-   "c": 1.42
-  },
-  {
-   "n": "Euro Stoxx 50",
-   "v": "6.051,3",
-   "c": 1.72
-  },
-  {
-   "n": "CAC 40",
-   "v": "8.074,5",
-   "c": 0.77
+   "v": "19.003,5",
+   "c": 0.88
   },
   {
    "n": "S&P 500",
-   "v": "7.196,6",
-   "c": 3.19
-  },
-  {
-   "n": "Nasdaq",
-   "v": "24.420,2",
-   "c": 4.14
+   "v": "7.301,3",
+   "c": 1.5
   },
   {
    "n": "Dow Jones",
-   "v": "48.973,8",
-   "c": 2.21
+   "v": "49.574,6",
+   "c": 1.2
   }
  ],
- "ticksNote": "Cierres del jueves 17. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del viernes 18 (vencimiento trimestral de derivados). DAX, CAC 40 y Euro Stoxx 50 omitidos: las fuentes no coinciden. El Nasdaq subió un 1,9 %, pero no hay un cierre coincidente entre fuentes.",
  "today": [
-  "<b>El BCE sube los tipos 0,25 pts, hasta el 2,75 %</b>, como se esperaba. El Banco de Inglaterra sorprendió manteniéndolos.",
-  "<b>Rebote general:</b> el IBEX sube un 1,04 % (18.838,2) y corta cinco caídas seguidas; Euro Stoxx 50 +1,72 % y DAX +1,42 %.",
-  "<b>Wall Street se dispara:</b> el S&P 500 sube un 3,19 % y el Nasdaq un 4,14 %, empujados por la IA y los chips.",
-  "<b>Micron bate todos los récords… y cae fuera de hora</b> (en torno a −6 %). Nike recorta ventas un 11 % y cede cerca de un 2 %.",
-  "<b>Resultados hoy:</b> Darden (≈13:00) y Carnival (antes de la apertura; llamada a las 16:00)."
+  "<b>Semana corta de Navidad:</b> el jueves 24, sesión reducida (Madrid cierra a las 14:00 y Wall Street hacia las 19:00, hora española) y el viernes 25, mercados cerrados.",
+  "<b>El IBEX recupera los 19.000</b> (+0,88 %, 19.003,5), pero cierra la semana con −0,2 %.",
+  "<b>Wall Street encadena tres días de subidas:</b> el S&P 500 suma un 1,5 % el viernes, hasta 7.301,3, su mejor racha de tres días desde abril de 2025.",
+  "<b>Carnival (+6,51 %) y Darden (≈+6 %)</b> celebran sus resultados.",
+  "<b>Resultados esta semana:</b> solo Paychex (martes, antes de abrir) y KB Home (martes, ≈22:00)."
  ],
- "quote": "Las semanas no se juzgan por sus martes, sino por sus viernes.",
+ "quote": "En semanas de poco volumen, el ruido parece señal.",
  "stocks": [
   {
-   "n": "Darden Restaurants",
+   "n": "Paychex",
    "m": "us",
    "c": "US",
-   "earn": "2026-12-18",
-   "tag": "Resultados hoy ≈13:00",
+   "earn": "2026-12-22",
+   "tag": "Resultados mar antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Dueña de Olive Garden. Llega a resultados tras subir con fuerza desde su último informe: el listón está alto.",
+   "why": "Sus cuentas dan pistas del empleo y los salarios en las pymes de EE. UU.",
    "lvl": "Reacción a los resultados",
-   "ev": "Resultados hoy ≈13:00",
-   "quip": "Pasta y previsiones en el mismo plato."
+   "ev": "Resultados 22 dic · antes de abrir",
+   "quip": "El termómetro de las nóminas."
+  },
+  {
+   "n": "KB Home",
+   "m": "us",
+   "c": "US",
+   "earn": "2026-12-22",
+   "tag": "Resultados mar ≈22:00",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Llega después del desplome de Lennar por las hipotecas caras: prueba de fuego para el sector de la vivienda.",
+   "lvl": "Reacción a los resultados",
+   "ev": "Resultados 22 dic · ≈22:00",
+   "quip": "Después de Lennar, nadie se fía de los ladrillos."
   },
   {
    "n": "Carnival",
    "m": "us",
    "c": "US",
-   "earn": "2026-12-18",
-   "tag": "Resultados hoy antes de abrir",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Cruceros: la caída del petróleo abarata su combustible y el mercado espera buenas reservas para 2027.",
-   "lvl": "Reacción a los resultados",
-   "ev": "Resultados hoy · llamada a las 16:00",
-   "quip": "Viento de cola con el crudo a la baja."
-  },
-  {
-   "n": "Micron",
-   "m": "us",
-   "c": "US",
-   "tag": "Récord… y cae fuera de hora",
+   "tag": "+6,5 % tras resultados",
    "p": "—",
    "v15": "wait",
    "v1m": "in",
-   "why": "Bate en todo (ingresos +366 % y BPA de 39,93 $) y mejora su previsión, pero cae en torno a un 6 % fuera de hora tras subir un 7,2 % en la sesión: recogida de beneficios y miedo al ciclo de la memoria.",
-   "lvl": "Ver la apertura",
+   "why": "Batió previsiones (BPA ajustado de 0,24 $ frente a 0,22 $), cerró un año de ingresos récord y sube el dividendo un 33 %, hasta 0,20 $. La acción ganó un 6,51 % el viernes.",
+   "lvl": "Ver si mantiene el impulso",
    "ev": "—",
-   "quip": "Hasta el alumno de matrícula recibe abucheos."
+   "quip": "Viento a favor y dividendo a bordo."
   },
   {
-   "n": "Nike",
+   "n": "Darden Restaurants",
    "m": "us",
    "c": "US",
-   "tag": "Ventas −11 %",
+   "tag": "+6 % tras resultados",
    "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Ingresos de 11.020 M$, un 11 % menos, y BPA de 0,37 $, justo por debajo de lo esperado. Cae cerca de un 2 % fuera de hora.",
-   "lvl": "Esperar a ver suelo",
+   "v15": "wait",
+   "v1m": "in",
+   "why": "Ventas de 3.290 M$ (+6 %) y mejor previsión de ventas. La acción subió cerca de un 6 % el viernes, aunque el beneficio quedó algo por debajo de lo esperado.",
+   "lvl": "—",
    "ev": "—",
-   "quip": "Just don't… todavía."
+   "quip": "La pasta convence más que el beneficio."
   },
   {
-   "n": "Merlin Properties",
+   "n": "BBVA",
    "m": "es",
    "c": "ES",
-   "tag": "Lideró el rebote",
+   "tag": "La banca remonta",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La que más subió del IBEX el jueves (+3,93 %), seguida de Rovi, Repsol y ACS, en el rebote que cortó cinco caídas seguidas.",
+   "why": "La banca, que cayó con fuerza martes y miércoles, empujó la remontada de final de semana que devolvió al IBEX a los 19.000.",
    "lvl": "—",
-   "ev": "—",
-   "quip": "El ladrillo también rebota."
+   "ev": "Sesión reducida el 24 (hasta las 14:00)",
+   "quip": "De villano a héroe en dos días."
   },
   {
-   "n": "Acciona",
+   "n": "Repsol",
    "m": "es",
    "c": "ES",
-   "tag": "Cae con la fusión de fondo",
+   "tag": "El crudo, caro",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Acciona y su filial energética cayeron cerca de un 4 % el jueves, con su fusión como telón de fondo. Vigilar novedades.",
+   "why": "Con el petróleo caro por la tensión en Oriente Próximo, las petroleras siguen sosteniendo al IBEX.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Juntas, pero no revueltas… de momento."
+   "quip": "Barril alto, Repsol contento."
   }
  ],
- "events": [],
+ "events": [
+  {
+   "d": "2026-12-24",
+   "t": "Nochebuena: sesión reducida",
+   "s": "Madrid hasta las 14:00; Wall Street hasta ≈19:00 (hora española)"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Navidad: mercados cerrados",
+   "s": "Sin sesión en Madrid ni en Wall Street"
+  }
+ ],
  "fundPlan": [
   {
    "b": "MSCI World (fondo)",
@@ -204,65 +195,20 @@
  ],
  "earnings": [
   {
-   "d": "2026-12-14",
-   "h": "≈22:00",
-   "n": "Oracle",
-   "c": "US",
-   "s": "BPA 2,04 $ vs 1,89 $ e ingresos de 22.090 M$ (+38 %); nube +80 % · el martes cerró con +9,86 %",
-   "hot": true
-  },
-  {
-   "d": "2026-12-16",
-   "h": "≈22:00",
-   "n": "Lennar",
-   "c": "US",
-   "s": "BPA ajustado 0,79 $ frente a ~1,41 $ esperado; ingresos de 7.650 M$ (−18 %) y pedidos −20 % · cae un 8-9 % fuera de hora"
-  },
-  {
-   "d": "2026-12-17",
+   "d": "2026-12-22",
    "h": "antes de abrir",
-   "n": "Accenture",
+   "n": "Paychex",
    "c": "US",
-   "s": "Ya publicado · resumen y reacción por confirmar (sin dos fuentes coincidentes)"
+   "s": "Nóminas y empleo de pymes"
   },
   {
-   "d": "2026-12-17",
-   "h": "antes de abrir",
-   "n": "Cintas",
-   "c": "US",
-   "s": "BPA ajustado 1,41 $ vs ~1,36 $; ventas de 3.066 M$ (+9,5 %) y mejora su previsión anual · subió en la sesión"
-  },
-  {
-   "d": "2026-12-17",
+   "d": "2026-12-22",
    "h": "≈22:00",
-   "n": "Micron",
+   "n": "KB Home",
    "c": "US",
-   "s": "Ingresos récord de 63.610 M$ (+366 %) y BPA ajustado de 39,93 $ vs 38,34 $ · tras subir un 7,2 % en la sesión, cae en torno a un 6 % fuera de hora",
-   "hot": true
-  },
-  {
-   "d": "2026-12-17",
-   "h": "≈22:00",
-   "n": "Nike",
-   "c": "US",
-   "s": "Ingresos de 11.020 M$ (−11 %) y BPA de 0,37 $, un céntimo por debajo de lo esperado · cae cerca de un 2 % fuera de hora",
-   "hot": true
-  },
-  {
-   "d": "2026-12-18",
-   "h": "≈13:00",
-   "n": "Darden Restaurants",
-   "c": "US",
-   "s": "Restaurantes (Olive Garden)"
-  },
-  {
-   "d": "2026-12-18",
-   "h": "antes de abrir (llamada 16:00)",
-   "n": "Carnival",
-   "c": "US",
-   "s": "Cruceros"
+   "s": "Constructora de viviendas"
   }
  ],
- "earningsNote": "Hora de España. «Antes de abrir» = antes de las 15:30 en EE. UU.; «≈22:00» = tras el cierre de Wall Street. FedEx no presenta en diciembre: ha cambiado su año fiscal. Bandera y siglas: país de la sede.",
- "stocksNote": "Primero, las empresas que presentan resultados hoy. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "earningsNote": "Semana de Navidad, con muy pocos resultados: solo Paychex y KB Home (martes 22) tienen fecha confirmada entre las grandes.",
+ "stocksNote": "Primero, las empresas que presentan resultados esta semana. Después, valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
