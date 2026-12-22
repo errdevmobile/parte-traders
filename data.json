@@ -1,57 +1,67 @@
 {
- "edition": "Lunes 21 dic 2026 · 7:00",
- "editionDate": "2026-12-21",
+ "edition": "Martes 22 dic 2026 · 7:00",
+ "editionDate": "2026-12-22",
  "draft": "",
  "mood": {
   "light": "g",
-  "title": "Semana de turrón",
-  "text": "Wall Street llega en racha y el IBEX vuelve a los 19.000. Semana corta y con poco volumen: más fácil que haya tirones raros."
+  "title": "Racha navideña",
+  "text": "Cuatro subidas seguidas en Wall Street y tres en el IBEX. Con poco volumen, cualquier titular puede mover mucho los precios."
  },
  "meme": {
-  "top": "El mercado en Navidad",
-  "bottom": "Medio día en la oficina y el resto, turrón",
+  "top": "El S&P 500: cuatro subidas seguidas",
+  "bottom": "Papá Noel: «yo todavía no he llegado»",
   "tag": "meme del día",
   "mood": "g"
  },
  "meme2": {
-  "top": "Carnival: dividendo +33 %",
-  "bottom": "Los accionistas ya buscan camarote",
-  "tag": "todos a bordo",
+  "top": "Técnicas Reunidas entra en el IBEX",
+  "bottom": "Primer día de cole con uniforme nuevo",
+  "tag": "bienvenida",
   "mood": "g"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.003,5",
-   "c": 0.88
+   "v": "19.138,5",
+   "c": 0.71
+  },
+  {
+   "n": "DAX",
+   "v": "25.787,0",
+   "c": 1.26
+  },
+  {
+   "n": "Euro Stoxx 50",
+   "v": "6.160,3",
+   "c": 0.65
   },
   {
    "n": "S&P 500",
-   "v": "7.301,3",
-   "c": 1.5
+   "v": "7.349,2",
+   "c": 0.66
   },
   {
-   "n": "Dow Jones",
-   "v": "49.574,6",
-   "c": 1.2
+   "n": "Nasdaq",
+   "v": "25.017,3",
+   "c": 0.52
   }
  ],
- "ticksNote": "Cierres del viernes 18 (vencimiento trimestral de derivados). DAX, CAC 40 y Euro Stoxx 50 omitidos: las fuentes no coinciden. El Nasdaq subió un 1,9 %, pero no hay un cierre coincidente entre fuentes.",
+ "ticksNote": "Cierres del lunes 21. CAC 40 (+0,82 %) y Dow Jones (+0,5 %) sin un nivel de cierre coincidente entre fuentes.",
  "today": [
-  "<b>Semana corta de Navidad:</b> el jueves 24, sesión reducida (Madrid cierra a las 14:00 y Wall Street hacia las 19:00, hora española) y el viernes 25, mercados cerrados.",
-  "<b>El IBEX recupera los 19.000</b> (+0,88 %, 19.003,5), pero cierra la semana con −0,2 %.",
-  "<b>Wall Street encadena tres días de subidas:</b> el S&P 500 suma un 1,5 % el viernes, hasta 7.301,3, su mejor racha de tres días desde abril de 2025.",
-  "<b>Carnival (+6,51 %) y Darden (≈+6 %)</b> celebran sus resultados.",
-  "<b>Resultados esta semana:</b> solo Paychex (martes, antes de abrir) y KB Home (martes, ≈22:00)."
+  "<b>Tercera subida seguida del IBEX:</b> +0,71 %, hasta 19.138,5, pese a las fuertes caídas de Logista (−9,21 %) y Enagás.",
+  "<b>Europa sube:</b> el DAX lidera (+1,26 %) y el Euro Stoxx 50 gana un 0,65 %.",
+  "<b>Wall Street encadena cuatro subidas:</b> el S&P 500 sube un 0,66 %, hasta 7.349,2, gracias a Alphabet y Meta. Caen los fabricantes de equipos para chips.",
+  "<b>Resultados hoy:</b> Paychex (antes de abrir) y KB Home (≈22:00), la prueba de la vivienda tras Lennar.",
+  "<b>Jueves 24, sesión reducida</b> (Madrid hasta las 14:00) y viernes 25, mercados cerrados."
  ],
- "quote": "En semanas de poco volumen, el ruido parece señal.",
+ "quote": "Las rachas se disfrutan; los stops no se olvidan.",
  "stocks": [
   {
    "n": "Paychex",
    "m": "us",
    "c": "US",
    "earn": "2026-12-22",
-   "tag": "Resultados mar antes de abrir",
+   "tag": "Resultados hoy antes de abrir",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -65,7 +75,7 @@
    "m": "us",
    "c": "US",
    "earn": "2026-12-22",
-   "tag": "Resultados mar ≈22:00",
+   "tag": "Resultados hoy ≈22:00",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
@@ -75,56 +85,69 @@
    "quip": "Después de Lennar, nadie se fía de los ladrillos."
   },
   {
-   "n": "Carnival",
+   "n": "KLA",
    "m": "us",
    "c": "US",
-   "tag": "+6,5 % tras resultados",
+   "tag": "Golpe a los equipos de chips",
    "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Batió previsiones (BPA ajustado de 0,24 $ frente a 0,22 $), cerró un año de ingresos récord y sube el dividendo un 33 %, hasta 0,20 $. La acción ganó un 6,51 % el viernes.",
-   "lvl": "Ver si mantiene el impulso",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Los fabricantes de equipos para chips (KLA, Applied Materials, Lam Research) cayeron con fuerza el lunes ante la votación en la Cámara de Representantes para limitar sus ventas a China.",
+   "lvl": "Esperar a ver el alcance de la ley",
    "ev": "—",
-   "quip": "Viento a favor y dividendo a bordo."
+   "quip": "Washington también diseña chips… de restricciones."
   },
   {
-   "n": "Darden Restaurants",
+   "n": "Alphabet",
    "m": "us",
    "c": "US",
-   "tag": "+6 % tras resultados",
+   "tag": "Tira del S&P 500",
    "p": "—",
-   "v15": "wait",
+   "v15": "in",
    "v1m": "in",
-   "why": "Ventas de 3.290 M$ (+6 %) y mejor previsión de ventas. La acción subió cerca de un 6 % el viernes, aunque el beneficio quedó algo por debajo de lo esperado.",
+   "why": "Junto con Meta, lideró la cuarta subida seguida del S&P 500 (+2,72 % el lunes).",
    "lvl": "—",
    "ev": "—",
-   "quip": "La pasta convence más que el beneficio."
+   "quip": "Cuando Google sube, el índice ni lo busca."
   },
   {
-   "n": "BBVA",
+   "n": "Logista",
    "m": "es",
    "c": "ES",
-   "tag": "La banca remonta",
+   "tag": "Se desploma",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "La que más cayó del IBEX el lunes (−9,21 %). Enagás también sufrió un fuerte descenso.",
+   "lvl": "Esperar a ver suelo",
+   "ev": "—",
+   "quip": "Logística de la caída: rápida y sin escalas."
+  },
+  {
+   "n": "Técnicas Reunidas",
+   "m": "es",
+   "c": "ES",
+   "tag": "Estrena IBEX",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La banca, que cayó con fuerza martes y miércoles, empujó la remontada de final de semana que devolvió al IBEX a los 19.000.",
+   "why": "Se ha incorporado al IBEX 35 en sustitución de Acciona Energía. Los fondos indexados tienen que comprarla.",
    "lvl": "—",
-   "ev": "Sesión reducida el 24 (hasta las 14:00)",
-   "quip": "De villano a héroe en dos días."
+   "ev": "—",
+   "quip": "Primer día en la liga de los grandes."
   },
   {
-   "n": "Repsol",
+   "n": "ArcelorMittal",
    "m": "es",
    "c": "ES",
-   "tag": "El crudo, caro",
+   "tag": "La mejor del IBEX",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Con el petróleo caro por la tensión en Oriente Próximo, las petroleras siguen sosteniendo al IBEX.",
+   "why": "Encabezó las subidas del IBEX el lunes, con un +4,94 %.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Barril alto, Repsol contento."
+   "quip": "Acero templado para la Navidad."
   }
  ],
  "events": [
