@@ -1,56 +1,136 @@
 {
- "edition": "Miércoles 23 dic 2026 · 7:00",
- "editionDate": "2026-12-23",
+ "edition": "Jueves 24 dic 2026 · 7:00",
+ "editionDate": "2026-12-24",
  "draft": "",
  "mood": {
-  "light": "a",
-  "title": "El IBEX sigue; los chips no",
-  "text": "Madrid encadena cuatro subidas, pero Wall Street frena por la nueva ley de chips. Volumen bajo antes de Nochebuena: prudencia."
+  "light": "g",
+  "title": "Feliz Nochebuena",
+  "text": "Cinco subidas seguidas en el IBEX y Europa en racha. Media sesión con poco volumen: buen día para mirar más y operar menos. ¡Felices fiestas!"
  },
  "meme": {
-  "top": "IBEX: cuatro subidas seguidas",
-  "bottom": "Los chips de EE. UU.: «¿y lo nuestro qué?»",
-  "tag": "meme del día",
-  "mood": "a"
+  "top": "El IBEX: cinco subidas seguidas",
+  "bottom": "Papá Noel: «este año te has portado bien»",
+  "tag": "meme navideño",
+  "mood": "g"
  },
  "meme2": {
-  "top": "Congreso de EE. UU.: ley de chips",
-  "bottom": "Nvidia: «esto no estaba en mi carta a los Reyes»",
-  "tag": "regalo envenenado",
-  "mood": "a"
+  "top": "Mercado a las 14:00 de Nochebuena",
+  "bottom": "Todos camino del cordero",
+  "tag": "cierre anticipado",
+  "mood": "g"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.300,1",
-   "c": 0.84
+   "v": "19.464,3",
+   "c": 0.85
+  },
+  {
+   "n": "DAX",
+   "v": "26.305,6",
+   "c": 1.41
+  },
+  {
+   "n": "Euro Stoxx 50",
+   "v": "6.241,5",
+   "c": 1.11
+  },
+  {
+   "n": "CAC 40",
+   "v": "8.355,7",
+   "c": 1.07
   },
   {
    "n": "S&P 500",
-   "v": "7.318,1",
-   "c": -0.42
+   "v": "7.378,4",
+   "c": 0.82
   },
   {
    "n": "Nasdaq",
-   "v": "24.746,0",
-   "c": -1.08
+   "v": "25.029,0",
+   "c": 1.14
   },
   {
    "n": "Dow Jones",
-   "v": "49.781,2",
-   "c": -0.04
+   "v": "50.106,5",
+   "c": 0.65
   }
  ],
- "ticksNote": "Cierres del martes 22. DAX, CAC 40 y Euro Stoxx 50 omitidos: las fuentes no coinciden (todos subieron entre un 0,4 % y un 0,7 % aprox.).",
+ "ticksNote": "Cierres del miércoles 23. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>Cuarta subida seguida del IBEX:</b> +0,84 %, hasta 19.300,1, mejor que el resto de Europa. Rovi, Logista y Telefónica, al frente.",
-  "<b>Wall Street corta la racha:</b> el S&P 500 cae un 0,42 % y el Nasdaq un 1,08 % después de que el Congreso aprobara la ley que frena la venta de chips avanzados a China.",
-  "<b>La confianza del consumidor de EE. UU. cae en diciembre</b> por la inflación persistente.",
-  "<b>Resultados:</b> Paychex bate y mejora su previsión (≈+2 %); KB Home, por debajo de lo esperado.",
-  "<b>Mañana, Nochebuena:</b> sesión reducida (Madrid hasta las 14:00; Wall Street hasta ≈19:00) y el viernes 25, mercados cerrados."
+  "<b>HOY, sesión reducida:</b> Madrid cierra a las 14:00 y Wall Street hacia las 19:00 (hora española). <b>Mañana, viernes 25, mercados cerrados</b>: no habrá parte. Volvemos el lunes 28.",
+  "<b>Quinta subida seguida del IBEX:</b> +0,85 %, hasta 19.464,3, su mejor cierre desde el 9 de diciembre. Europa, aún mejor: DAX +1,41 %, Euro Stoxx 50 +1,11 %.",
+  "<b>Wall Street sube en su última sesión completa de la semana:</b> el S&P 500 suma un 0,82 % y el Dow cierra por encima de los 50.000. El crudo baja.",
+  "<b>EE. UU.:</b> la inflación PCE se queda en el 3,8 % interanual en noviembre y se confirma que el PIB creció un 4,3 % en el 3T.",
+  "<b>KB Home</b> presenta resultados por debajo de lo esperado (ingresos −9 %)."
  ],
- "quote": "Antes de vacaciones, el mejor trade suele ser cerrar los que sobran.",
+ "quote": "El mejor regalo de Navidad para una cartera: no tocarla mientras dura la cena.",
  "stocks": [
+  {
+   "n": "Técnicas Reunidas",
+   "m": "es",
+   "c": "ES",
+   "tag": "Lidera el IBEX",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "La que más subió del IBEX el miércoles (+3,51 %), en su primera semana dentro del índice. Le siguieron Acerinox (+1,82 %), Acciona y Cellnex.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Recién llegada y ya en cabeza."
+  },
+  {
+   "n": "Rovi",
+   "m": "es",
+   "c": "ES",
+   "tag": "La única en rojo",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Fue el único valor del IBEX que cerró en negativo el miércoles (−1,36 %), tras liderar las subidas el martes.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Alguien tenía que quedarse sin turrón."
+  },
+  {
+   "n": "Acerinox",
+   "m": "es",
+   "c": "ES",
+   "tag": "Sube con fuerza",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Entre las que más subieron del IBEX el miércoles (+1,82 %), en un día de subidas generalizadas en Europa.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Acero inoxidable, ánimo también."
+  },
+  {
+   "n": "Nvidia",
+   "m": "us",
+   "c": "US",
+   "tag": "S&P le rebaja el rating",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "S&P rebajó la calificación de Nvidia tras la aprobación en el Congreso de la ley que frena la venta de chips avanzados a China. Trump aún no ha dicho si la firmará.",
+   "lvl": "Esperar a la firma de la ley",
+   "ev": "—",
+   "quip": "Hasta las agencias de rating se ponen el gorro de Grinch."
+  },
+  {
+   "n": "Delta Air Lines",
+   "m": "us",
+   "c": "US",
+   "tag": "El crudo baja",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Las aerolíneas subieron el miércoles con la caída del petróleo. Viajar por Navidad sale un poco más barato… para ellas.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Queroseno a la baja, alas arriba."
+  },
   {
    "n": "KB Home",
    "m": "us",
@@ -59,83 +139,13 @@
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Ingresos −9 % y BPA de 1,07 $, por debajo de lo esperado, con las hipotecas por encima del 5 %. Reacción fuera de hora por confirmar.",
-   "lvl": "Ver la apertura",
-   "ev": "—",
-   "quip": "La vivienda sigue sin calefacción."
-  },
-  {
-   "n": "Nvidia",
-   "m": "us",
-   "c": "US",
-   "tag": "Ley de chips a China",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Nvidia y los grandes de los chips arrastraron a Wall Street el martes después de que el Congreso aprobara una ley para que los chips más avanzados no lleguen a China. Lam Research cayó un 6,3 %.",
-   "lvl": "Esperar a ver suelo",
-   "ev": "—",
-   "quip": "Exportar es de humanos; prohibir, de congresistas."
-  },
-  {
-   "n": "Paychex",
-   "m": "us",
-   "c": "US",
-   "tag": "Bate y mejora previsión",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Batió en beneficio (1,30 $ por acción), mejoró su previsión anual y cerró con una subida cercana al 2 %, tras llegar a subir hasta un 7 %.",
+   "why": "Ingresos −9 % y BPA de 1,07 $, por debajo de lo esperado, con las hipotecas caras. Reacción en bolsa todavía por confirmar.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Las nóminas cuadran."
-  },
-  {
-   "n": "Rovi",
-   "m": "es",
-   "c": "ES",
-   "tag": "Lidera el IBEX",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "La que más subió del IBEX el martes (+3,17 %), seguida de Logista (+2,66 %) y Telefónica (+2,41 %).",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Receta navideña: subidas."
-  },
-  {
-   "n": "Telefónica",
-   "m": "es",
-   "c": "ES",
-   "tag": "Sostiene el IBEX",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Junto con la banca, mantuvo al IBEX por encima de los 19.300 (+2,41 % el martes).",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "La teleco vuelve a dar señal."
-  },
-  {
-   "n": "IAG",
-   "m": "es",
-   "c": "ES",
-   "tag": "La peor del IBEX",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "La que más cayó del IBEX el martes (−0,95 %), con el Brent rebotando cerca de un 2,75 %.",
-   "lvl": "Esperar",
-   "ev": "—",
-   "quip": "Combustible caro, alas cortas."
+   "quip": "La vivienda sigue en obras."
   }
  ],
  "events": [
-  {
-   "d": "2026-12-23",
-   "t": "EE. UU.: inflación PCE de noviembre y PIB del 3T",
-   "s": "Último gran dato antes de Navidad"
-  },
   {
    "d": "2026-12-24",
    "t": "Nochebuena: sesión reducida",
@@ -144,6 +154,16 @@
   {
    "d": "2026-12-25",
    "t": "Navidad: mercados cerrados",
+   "s": "Sin sesión en Madrid ni en Wall Street"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Nochevieja: sesión reducida en Madrid",
+   "s": "La bolsa española abre solo hasta las 14:00"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Año Nuevo: mercados cerrados",
    "s": "Sin sesión en Madrid ni en Wall Street"
   }
  ],
@@ -214,9 +234,9 @@
    "h": "≈22:00",
    "n": "KB Home",
    "c": "US",
-   "s": "Ingresos de 1.540 M$ (−9 %) y BPA de 1,07 $, por debajo de los ~1,20 $ esperados · reacción por confirmar"
+   "s": "Ingresos de 1.540 M$ (−9 %) y BPA de 1,07 $, por debajo de los ~1,20 $ esperados · reacción por confirmar (sin dos fuentes coincidentes)"
   }
  ],
- "earningsNote": "Semana de Navidad: ya han presentado Paychex y KB Home. No hay más grandes con resultados confirmados hasta el viernes.",
- "stocksNote": "Esta semana no hay más resultados de grandes empresas: el radar recoge valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
+ "earningsNote": "No hay más resultados de grandes empresas hasta enero.",
+ "stocksNote": "Sin resultados de grandes empresas hasta enero: el radar recoge valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
