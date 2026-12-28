@@ -1,161 +1,128 @@
 {
- "edition": "Jueves 24 dic 2026 · 7:00",
- "editionDate": "2026-12-24",
+ "edition": "Lunes 28 dic 2026 · 7:00",
+ "editionDate": "2026-12-28",
  "draft": "",
  "mood": {
   "light": "g",
-  "title": "Feliz Nochebuena",
-  "text": "Cinco subidas seguidas en el IBEX y Europa en racha. Media sesión con poco volumen: buen día para mirar más y operar menos. ¡Felices fiestas!"
+  "title": "Vuelta del turrón",
+  "text": "Seis subidas seguidas en el IBEX y tregua comercial prorrogada. Semana de poco volumen y cierre de año: cuidado con los movimientos exagerados."
  },
  "meme": {
-  "top": "El IBEX: cinco subidas seguidas",
-  "bottom": "Papá Noel: «este año te has portado bien»",
-  "tag": "meme navideño",
+  "top": "El IBEX: seis subidas seguidas",
+  "bottom": "Los Reyes Magos: «nos habéis dejado sin trabajo»",
+  "tag": "meme del día",
   "mood": "g"
  },
  "meme2": {
-  "top": "Mercado a las 14:00 de Nochebuena",
-  "bottom": "Todos camino del cordero",
-  "tag": "cierre anticipado",
+  "top": "EE. UU. y China: tregua hasta julio",
+  "bottom": "El mercado: «¿me lo envuelves para regalo?»",
+  "tag": "regalo de Navidad",
   "mood": "g"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.464,3",
-   "c": 0.85
-  },
-  {
-   "n": "DAX",
-   "v": "26.305,6",
-   "c": 1.41
-  },
-  {
-   "n": "Euro Stoxx 50",
-   "v": "6.241,5",
-   "c": 1.11
+   "v": "19.532,3",
+   "c": 0.35
   },
   {
    "n": "CAC 40",
-   "v": "8.355,7",
-   "c": 1.07
+   "v": "8.382,2",
+   "c": 0.32
   },
   {
    "n": "S&P 500",
-   "v": "7.378,4",
-   "c": 0.82
+   "v": "7.430,9",
+   "c": 0.71
   },
   {
    "n": "Nasdaq",
-   "v": "25.029,0",
-   "c": 1.14
+   "v": "25.187,2",
+   "c": 0.63
   },
   {
    "n": "Dow Jones",
-   "v": "50.106,5",
-   "c": 0.65
+   "v": "50.539,2",
+   "c": 0.86
   }
  ],
- "ticksNote": "Cierres del miércoles 23. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del jueves 24 (sesión reducida). Fráncfort no abrió (DAX sin cambios) y el Euro Stoxx 50 queda fuera porque las fuentes no coinciden. El viernes 25 no hubo sesión.",
  "today": [
-  "<b>HOY, sesión reducida:</b> Madrid cierra a las 14:00 y Wall Street hacia las 19:00 (hora española). <b>Mañana, viernes 25, mercados cerrados</b>: no habrá parte. Volvemos el lunes 28.",
-  "<b>Quinta subida seguida del IBEX:</b> +0,85 %, hasta 19.464,3, su mejor cierre desde el 9 de diciembre. Europa, aún mejor: DAX +1,41 %, Euro Stoxx 50 +1,11 %.",
-  "<b>Wall Street sube en su última sesión completa de la semana:</b> el S&P 500 suma un 0,82 % y el Dow cierra por encima de los 50.000. El crudo baja.",
-  "<b>EE. UU.:</b> la inflación PCE se queda en el 3,8 % interanual en noviembre y se confirma que el PIB creció un 4,3 % en el 3T.",
-  "<b>KB Home</b> presenta resultados por debajo de lo esperado (ingresos −9 %)."
+  "<b>EE. UU. y China prorrogan seis meses su tregua comercial</b>, hasta el 10 de julio de 2027, y evitan nuevas subidas de aranceles.",
+  "<b>El IBEX encadena seis subidas seguidas</b>, su mejor racha desde agosto: +0,35 % en Nochebuena, hasta 19.532,3. Sabadell, Grifols y Santander, al frente.",
+  "<b>Wall Street sube en la sesión reducida del jueves:</b> el S&P 500 +0,71 % y el Dow +0,86 %, por encima de 50.500. En la semana, el S&P 500 suma un 1,78 %.",
+  "<b>Los chips, a contracorriente:</b> cierran la semana con pérdidas por la ley que limita sus ventas a China.",
+  "<b>Última semana del año:</b> el jueves 31, sesión reducida en Madrid (hasta las 14:00) y el viernes 1, Año Nuevo, mercados cerrados (no habrá parte)."
  ],
- "quote": "El mejor regalo de Navidad para una cartera: no tocarla mientras dura la cena.",
+ "quote": "La última semana del año no hace la rentabilidad, pero puede estropearla.",
  "stocks": [
   {
-   "n": "Técnicas Reunidas",
+   "n": "Banco Sabadell",
    "m": "es",
    "c": "ES",
-   "tag": "Lidera el IBEX",
+   "tag": "Lideró Nochebuena",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La que más subió del IBEX el miércoles (+3,51 %), en su primera semana dentro del índice. Le siguieron Acerinox (+1,82 %), Acciona y Cellnex.",
+   "why": "La que más subió del IBEX en Nochebuena (+1,61 %), con la banca tirando del índice, que encadena seis subidas seguidas, su mejor racha desde agosto.",
    "lvl": "—",
-   "ev": "—",
-   "quip": "Recién llegada y ya en cabeza."
+   "ev": "Sesión reducida el 31 (hasta las 14:00)",
+   "quip": "El turrón le sentó bien."
   },
   {
-   "n": "Rovi",
-   "m": "es",
-   "c": "ES",
-   "tag": "La única en rojo",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Fue el único valor del IBEX que cerró en negativo el miércoles (−1,36 %), tras liderar las subidas el martes.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Alguien tenía que quedarse sin turrón."
-  },
-  {
-   "n": "Acerinox",
+   "n": "Grifols",
    "m": "es",
    "c": "ES",
    "tag": "Sube con fuerza",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Entre las que más subieron del IBEX el miércoles (+1,82 %), en un día de subidas generalizadas en Europa.",
+   "why": "Segunda mejor del IBEX el jueves (+1,24 %), por detrás de Sabadell y por delante de Santander (+1 %).",
    "lvl": "—",
    "ev": "—",
-   "quip": "Acero inoxidable, ánimo también."
+   "quip": "Plasma navideño."
   },
   {
-   "n": "Nvidia",
-   "m": "us",
-   "c": "US",
-   "tag": "S&P le rebaja el rating",
+   "n": "Banco Santander",
+   "m": "es",
+   "c": "ES",
+   "tag": "La banca empuja",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "S&P rebajó la calificación de Nvidia tras la aprobación en el Congreso de la ley que frena la venta de chips avanzados a China. Trump aún no ha dicho si la firmará.",
+   "why": "Subió un 1 % en Nochebuena. La banca vuelve a ser el motor del IBEX en el cierre de año.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "El banco rojo, en verde."
+  },
+  {
+   "n": "Microsoft",
+   "m": "us",
+   "c": "US",
+   "tag": "Big Tech tira",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "in",
+   "why": "Las grandes tecnológicas (Apple, Microsoft, Amazon, Alphabet, Meta) explican la mayor parte de la subida semanal del S&P 500 (+1,78 %). La prórroga de la tregua comercial con China ayuda.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Ventanas abiertas a 2027."
+  },
+  {
+   "n": "AMD",
+   "m": "us",
+   "c": "US",
+   "tag": "Los chips sufren",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Los fabricantes de chips cerraron la semana en rojo por la ley que limita la venta de chips de IA a China, mientras el resto del mercado subía.",
    "lvl": "Esperar a la firma de la ley",
    "ev": "—",
-   "quip": "Hasta las agencias de rating se ponen el gorro de Grinch."
-  },
-  {
-   "n": "Delta Air Lines",
-   "m": "us",
-   "c": "US",
-   "tag": "El crudo baja",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Las aerolíneas subieron el miércoles con la caída del petróleo. Viajar por Navidad sale un poco más barato… para ellas.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Queroseno a la baja, alas arriba."
-  },
-  {
-   "n": "KB Home",
-   "m": "us",
-   "c": "US",
-   "tag": "Resultados flojos",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Ingresos −9 % y BPA de 1,07 $, por debajo de lo esperado, con las hipotecas caras. Reacción en bolsa todavía por confirmar.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "La vivienda sigue en obras."
+   "quip": "La tregua comercial no llegó a los chips."
   }
  ],
  "events": [
-  {
-   "d": "2026-12-24",
-   "t": "Nochebuena: sesión reducida",
-   "s": "Madrid hasta las 14:00; Wall Street hasta ≈19:00 (hora española)"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Navidad: mercados cerrados",
-   "s": "Sin sesión en Madrid ni en Wall Street"
-  },
   {
    "d": "2026-12-31",
    "t": "Nochevieja: sesión reducida en Madrid",
@@ -221,22 +188,7 @@
    "u": "Satélite"
   }
  ],
- "earnings": [
-  {
-   "d": "2026-12-22",
-   "h": "antes de abrir",
-   "n": "Paychex",
-   "c": "US",
-   "s": "BPA ajustado 1,30 $ vs ~1,28 $; ingresos de 1.630 M$ (+4 %) y mejora su previsión de beneficio · cerró con una subida cercana al 2 %"
-  },
-  {
-   "d": "2026-12-22",
-   "h": "≈22:00",
-   "n": "KB Home",
-   "c": "US",
-   "s": "Ingresos de 1.540 M$ (−9 %) y BPA de 1,07 $, por debajo de los ~1,20 $ esperados · reacción por confirmar (sin dos fuentes coincidentes)"
-  }
- ],
- "earningsNote": "No hay más resultados de grandes empresas hasta enero.",
+ "earnings": [],
+ "earningsNote": "Última semana del año: no hay resultados de grandes empresas confirmados hasta enero.",
  "stocksNote": "Sin resultados de grandes empresas hasta enero: el radar recoge valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
