@@ -1,125 +1,143 @@
 {
- "edition": "Lunes 28 dic 2026 · 7:00",
- "editionDate": "2026-12-28",
+ "edition": "Martes 29 dic 2026 · 7:00",
+ "editionDate": "2026-12-29",
  "draft": "",
  "mood": {
-  "light": "g",
-  "title": "Vuelta del turrón",
-  "text": "Seis subidas seguidas en el IBEX y tregua comercial prorrogada. Semana de poco volumen y cierre de año: cuidado con los movimientos exagerados."
+  "light": "a",
+  "title": "Geopolítica de fin de año",
+  "text": "Europa mantiene la racha, pero el ataque de EE. UU. a Cuba y la ley de chips frenan a Wall Street. Poco volumen: los sustos pesan más de lo normal."
  },
  "meme": {
-  "top": "El IBEX: seis subidas seguidas",
-  "bottom": "Los Reyes Magos: «nos habéis dejado sin trabajo»",
+  "top": "El IBEX: siete subidas seguidas",
+  "bottom": "+0,03 % el lunes: «una racha es una racha»",
   "tag": "meme del día",
-  "mood": "g"
+  "mood": "a"
  },
  "meme2": {
-  "top": "EE. UU. y China: tregua hasta julio",
-  "bottom": "El mercado: «¿me lo envuelves para regalo?»",
-  "tag": "regalo de Navidad",
-  "mood": "g"
+  "top": "Planes para Nochevieja",
+  "bottom": "Cerrar posiciones antes de las uvas",
+  "tag": "sabiduría de diciembre",
+  "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.532,3",
-   "c": 0.35
+   "v": "19.537,6",
+   "c": 0.03
+  },
+  {
+   "n": "DAX",
+   "v": "26.454,6",
+   "c": 0.57
   },
   {
    "n": "CAC 40",
-   "v": "8.382,2",
-   "c": 0.32
+   "v": "8.401,2",
+   "c": 0.23
   },
   {
    "n": "S&P 500",
-   "v": "7.430,9",
-   "c": 0.71
+   "v": "7.419,0",
+   "c": -0.16
   },
   {
    "n": "Nasdaq",
-   "v": "25.187,2",
-   "c": 0.63
+   "v": "25.090,6",
+   "c": -0.38
   },
   {
    "n": "Dow Jones",
-   "v": "50.539,2",
-   "c": 0.86
+   "v": "50.481,9",
+   "c": -0.11
   }
  ],
- "ticksNote": "Cierres del jueves 24 (sesión reducida). Fráncfort no abrió (DAX sin cambios) y el Euro Stoxx 50 queda fuera porque las fuentes no coinciden. El viernes 25 no hubo sesión.",
+ "ticksNote": "Cierres del lunes 28. Euro Stoxx 50 omitido: las fuentes no coinciden. Londres estuvo cerrado (Boxing Day).",
  "today": [
-  "<b>EE. UU. y China prorrogan seis meses su tregua comercial</b>, hasta el 10 de julio de 2027, y evitan nuevas subidas de aranceles.",
-  "<b>El IBEX encadena seis subidas seguidas</b>, su mejor racha desde agosto: +0,35 % en Nochebuena, hasta 19.532,3. Sabadell, Grifols y Santander, al frente.",
-  "<b>Wall Street sube en la sesión reducida del jueves:</b> el S&P 500 +0,71 % y el Dow +0,86 %, por encima de 50.500. En la semana, el S&P 500 suma un 1,78 %.",
-  "<b>Los chips, a contracorriente:</b> cierran la semana con pérdidas por la ley que limita sus ventas a China.",
-  "<b>Última semana del año:</b> el jueves 31, sesión reducida en Madrid (hasta las 14:00) y el viernes 1, Año Nuevo, mercados cerrados (no habrá parte)."
+  "<b>EE. UU. ataca objetivos militares en Cuba</b> (programa de drones y misiles) y la aviación civil estadounidense prohíbe los vuelos por el espacio aéreo cubano. Los valores de viajes, a la baja.",
+  "<b>Wall Street cede algo:</b> el S&P 500 −0,16 % y el Nasdaq −0,38 %, con las grandes tecnológicas y los chips en rojo por la incertidumbre de la ley de exportaciones a China.",
+  "<b>El IBEX salva su racha:</b> séptima subida seguida (+0,03 %, 19.537,6). Repsol, al frente; Amadeus, a la cola.",
+  "<b>Europa sigue en verde:</b> DAX +0,57 % y CAC +0,23 %.",
+  "<b>Jueves 31, sesión reducida en Madrid</b> (hasta las 14:00) y viernes 1, Año Nuevo, mercados cerrados (no habrá parte)."
  ],
- "quote": "La última semana del año no hace la rentabilidad, pero puede estropearla.",
+ "quote": "A final de año, el riesgo no se va de vacaciones.",
  "stocks": [
   {
-   "n": "Banco Sabadell",
+   "n": "Amadeus",
    "m": "es",
    "c": "ES",
-   "tag": "Lideró Nochebuena",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "La que más subió del IBEX en Nochebuena (+1,61 %), con la banca tirando del índice, que encadena seis subidas seguidas, su mejor racha desde agosto.",
-   "lvl": "—",
-   "ev": "Sesión reducida el 31 (hasta las 14:00)",
-   "quip": "El turrón le sentó bien."
-  },
-  {
-   "n": "Grifols",
-   "m": "es",
-   "c": "ES",
-   "tag": "Sube con fuerza",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Segunda mejor del IBEX el jueves (+1,24 %), por detrás de Sabadell y por delante de Santander (+1 %).",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Plasma navideño."
-  },
-  {
-   "n": "Banco Santander",
-   "m": "es",
-   "c": "ES",
-   "tag": "La banca empuja",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Subió un 1 % en Nochebuena. La banca vuelve a ser el motor del IBEX en el cierre de año.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "El banco rojo, en verde."
-  },
-  {
-   "n": "Microsoft",
-   "m": "us",
-   "c": "US",
-   "tag": "Big Tech tira",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "in",
-   "why": "Las grandes tecnológicas (Apple, Microsoft, Amazon, Alphabet, Meta) explican la mayor parte de la subida semanal del S&P 500 (+1,78 %). La prórroga de la tregua comercial con China ayuda.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Ventanas abiertas a 2027."
-  },
-  {
-   "n": "AMD",
-   "m": "us",
-   "c": "US",
-   "tag": "Los chips sufren",
+   "tag": "La peor del IBEX",
    "p": "—",
    "v15": "no",
    "v1m": "wait",
-   "why": "Los fabricantes de chips cerraron la semana en rojo por la ley que limita la venta de chips de IA a China, mientras el resto del mercado subía.",
-   "lvl": "Esperar a la firma de la ley",
+   "why": "La que más cayó del IBEX el lunes (−1,57 %), en un día en que los valores de viajes sufrieron tras el ataque de EE. UU. a Cuba y el cierre del espacio aéreo cubano a los vuelos.",
+   "lvl": "Esperar",
    "ev": "—",
-   "quip": "La tregua comercial no llegó a los chips."
+   "quip": "Las reservas también sienten la geopolítica."
+  },
+  {
+   "n": "Repsol",
+   "m": "es",
+   "c": "ES",
+   "tag": "Lidera el IBEX",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "La mejor del IBEX el lunes (+1,50 %), seguida de Logista (+0,92 %) y Ferrovial (+0,90 %), en una sesión casi plana que mantiene la racha de siete subidas.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Cuando hay tensión, el barril manda."
+  },
+  {
+   "n": "Ferrovial",
+   "m": "es",
+   "c": "ES",
+   "tag": "Entre las mejores",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Tercera mejor del IBEX el lunes (+0,90 %), en una jornada de poco volumen.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Autopistas despejadas para cerrar el año."
+  },
+  {
+   "n": "Carnival",
+   "m": "us",
+   "c": "US",
+   "tag": "Los viajes, castigados",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Las empresas de viajes y cruceros cayeron el lunes tras los ataques de EE. UU. contra el programa de drones y misiles de Cuba, y el cierre del espacio aéreo cubano.",
+   "lvl": "Esperar a que baje la tensión",
+   "ev": "—",
+   "quip": "El Caribe, menos tranquilo de lo que dice el folleto."
+  },
+  {
+   "n": "Moderna",
+   "m": "us",
+   "c": "US",
+   "tag": "La peor del S&P 500",
+   "p": "—",
+   "v15": "no",
+   "v1m": "wait",
+   "why": "Fue la que más cayó del S&P 500 el lunes, aunque todavía es la que más sube en el año con diferencia.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Hasta las campeonas necesitan respirar."
+  },
+  {
+   "n": "Tesla",
+   "m": "us",
+   "c": "US",
+   "tag": "Pesan las tecnológicas",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "wait",
+   "why": "Cayó un 1,95 % el lunes, con las grandes tecnológicas en rojo por la tensión con Cuba y la incertidumbre de la ley de chips a China.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Ni el piloto automático esquiva la geopolítica."
   }
  ],
  "events": [
