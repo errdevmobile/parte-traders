@@ -1,143 +1,122 @@
 {
- "edition": "Martes 29 dic 2026 · 7:00",
- "editionDate": "2026-12-29",
+ "edition": "Miércoles 30 dic 2026 · 7:00",
+ "editionDate": "2026-12-30",
  "draft": "",
  "mood": {
   "light": "a",
-  "title": "Geopolítica de fin de año",
-  "text": "Europa mantiene la racha, pero el ataque de EE. UU. a Cuba y la ley de chips frenan a Wall Street. Poco volumen: los sustos pesan más de lo normal."
+  "title": "Racha en Madrid, dudas en Wall Street",
+  "text": "El IBEX enlaza ocho subidas y roza el 13 % anual, pero en EE. UU. pesan los chips, los tipos altos y la tensión con Cuba. Última sesión completa del año."
  },
  "meme": {
-  "top": "El IBEX: siete subidas seguidas",
-  "bottom": "+0,03 % el lunes: «una racha es una racha»",
+  "top": "El IBEX: ocho subidas seguidas",
+  "bottom": "Las uvas: «a ver si llegas a doce»",
   "tag": "meme del día",
   "mood": "a"
  },
  "meme2": {
-  "top": "Planes para Nochevieja",
-  "bottom": "Cerrar posiciones antes de las uvas",
-  "tag": "sabiduría de diciembre",
+  "top": "Bono de EE. UU. al 5 %",
+  "bottom": "Las tecnológicas: «¿quién ha invitado a este?»",
+  "tag": "aguafiestas",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.537,6",
-   "c": 0.03
+   "v": "19.551,8",
+   "c": 0.07
   },
   {
    "n": "DAX",
-   "v": "26.454,6",
-   "c": 0.57
+   "v": "26.493",
+   "c": 0.15
+  },
+  {
+   "n": "Euro Stoxx 50",
+   "v": "6.297,1",
+   "c": 0.1
   },
   {
    "n": "CAC 40",
-   "v": "8.401,2",
-   "c": 0.23
+   "v": "8.396,1",
+   "c": -0.06
   },
   {
    "n": "S&P 500",
-   "v": "7.419,0",
-   "c": -0.16
+   "v": "7.393,4",
+   "c": -0.34
   },
   {
    "n": "Nasdaq",
-   "v": "25.090,6",
-   "c": -0.38
+   "v": "24.936,3",
+   "c": -0.61
   },
   {
    "n": "Dow Jones",
-   "v": "50.481,9",
-   "c": -0.11
+   "v": "50.455,9",
+   "c": -0.05
   }
  ],
- "ticksNote": "Cierres del lunes 28. Euro Stoxx 50 omitido: las fuentes no coinciden. Londres estuvo cerrado (Boxing Day).",
+ "ticksNote": "Cierres del martes 29. Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>EE. UU. ataca objetivos militares en Cuba</b> (programa de drones y misiles) y la aviación civil estadounidense prohíbe los vuelos por el espacio aéreo cubano. Los valores de viajes, a la baja.",
-  "<b>Wall Street cede algo:</b> el S&P 500 −0,16 % y el Nasdaq −0,38 %, con las grandes tecnológicas y los chips en rojo por la incertidumbre de la ley de exportaciones a China.",
-  "<b>El IBEX salva su racha:</b> séptima subida seguida (+0,03 %, 19.537,6). Repsol, al frente; Amadeus, a la cola.",
-  "<b>Europa sigue en verde:</b> DAX +0,57 % y CAC +0,23 %.",
-  "<b>Jueves 31, sesión reducida en Madrid</b> (hasta las 14:00) y viernes 1, Año Nuevo, mercados cerrados (no habrá parte)."
+  "<b>El IBEX encadena ocho subidas seguidas</b>, su mejor racha en un año (+0,07 %, 19.551,8), y gana cerca de un 13 % en 2026 a falta de dos sesiones.",
+  "<b>Wall Street, a la baja:</b> el S&P 500 −0,34 % y el Nasdaq −0,61 %, con los chips (Micron −4,54 %) y el bono a 10 años por encima del 5 %. El S&P 500 sube un 8 % en el año.",
+  "<b>Cuba rompe relaciones diplomáticas con EE. UU.</b> tras los ataques del lunes; por ahora no hay represalias militares y el mercado reacciona con calma.",
+  "<b>Trump deja que la ley de chips a China entre en vigor sin su firma.</b> El petróleo encadena cuatro días de caídas.",
+  "<b>Mañana, jueves 31, sesión reducida en Madrid</b> (hasta las 14:00) y el viernes 1, Año Nuevo, mercados cerrados (no habrá parte)."
  ],
- "quote": "A final de año, el riesgo no se va de vacaciones.",
+ "quote": "Cerrar el año en positivo es bueno; cerrarlo con un plan para el siguiente, mejor.",
  "stocks": [
   {
-   "n": "Amadeus",
-   "m": "es",
-   "c": "ES",
-   "tag": "La peor del IBEX",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "La que más cayó del IBEX el lunes (−1,57 %), en un día en que los valores de viajes sufrieron tras el ataque de EE. UU. a Cuba y el cierre del espacio aéreo cubano a los vuelos.",
-   "lvl": "Esperar",
-   "ev": "—",
-   "quip": "Las reservas también sienten la geopolítica."
-  },
-  {
-   "n": "Repsol",
+   "n": "Grifols",
    "m": "es",
    "c": "ES",
    "tag": "Lidera el IBEX",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La mejor del IBEX el lunes (+1,50 %), seguida de Logista (+0,92 %) y Ferrovial (+0,90 %), en una sesión casi plana que mantiene la racha de siete subidas.",
+   "why": "La que más subió del IBEX el martes (+1,7 %), con Solaria y Repsol también entre las mejores, en la octava subida seguida del índice.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Cuando hay tensión, el barril manda."
+   "quip": "Cierra el año con buena analítica."
   },
   {
-   "n": "Ferrovial",
+   "n": "Solaria",
    "m": "es",
    "c": "ES",
    "tag": "Entre las mejores",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Tercera mejor del IBEX el lunes (+0,90 %), en una jornada de poco volumen.",
+   "why": "Segunda mejor del IBEX el martes, en una sesión plana y con poco volumen.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Autopistas despejadas para cerrar el año."
+   "quip": "Sol de invierno, pero sol."
   },
   {
-   "n": "Carnival",
+   "n": "Micron",
    "m": "us",
    "c": "US",
-   "tag": "Los viajes, castigados",
+   "tag": "Arrastra a los chips",
    "p": "—",
    "v15": "no",
    "v1m": "wait",
-   "why": "Las empresas de viajes y cruceros cayeron el lunes tras los ataques de EE. UU. contra el programa de drones y misiles de Cuba, y el cierre del espacio aéreo cubano.",
-   "lvl": "Esperar a que baje la tensión",
+   "why": "Cayó un 4,54 % el martes y lideró las caídas de los chips, por la ley que limita sus exportaciones a China (Trump la deja entrar en vigor sin su firma) y por la competencia de un rival chino en memoria.",
+   "lvl": "Esperar a ver suelo",
    "ev": "—",
-   "quip": "El Caribe, menos tranquilo de lo que dice el folleto."
+   "quip": "La memoria del mercado es corta… y la de Micron, cara."
   },
   {
-   "n": "Moderna",
+   "n": "Alphabet",
    "m": "us",
    "c": "US",
-   "tag": "La peor del S&P 500",
-   "p": "—",
-   "v15": "no",
-   "v1m": "wait",
-   "why": "Fue la que más cayó del S&P 500 el lunes, aunque todavía es la que más sube en el año con diferencia.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Hasta las campeonas necesitan respirar."
-  },
-  {
-   "n": "Tesla",
-   "m": "us",
-   "c": "US",
-   "tag": "Pesan las tecnológicas",
+   "tag": "Pesan las grandes tecnológicas",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Cayó un 1,95 % el lunes, con las grandes tecnológicas en rojo por la tensión con Cuba y la incertidumbre de la ley de chips a China.",
+   "why": "Bajó un 1,59 % el martes, entre las tecnológicas que más pesaron, con el bono a 10 años de EE. UU. por encima del 5 %.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Ni el piloto automático esquiva la geopolítica."
+   "quip": "Ni buscándolo encuentra el verde."
   }
  ],
  "events": [
