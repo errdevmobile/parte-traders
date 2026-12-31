@@ -1,122 +1,122 @@
 {
- "edition": "Miércoles 30 dic 2026 · 7:00",
- "editionDate": "2026-12-30",
+ "edition": "Jueves 31 dic 2026 · 7:00",
+ "editionDate": "2026-12-31",
  "draft": "",
  "mood": {
   "light": "a",
-  "title": "Racha en Madrid, dudas en Wall Street",
-  "text": "El IBEX enlaza ocho subidas y roza el 13 % anual, pero en EE. UU. pesan los chips, los tipos altos y la tensión con Cuba. Última sesión completa del año."
+  "title": "Fin de año a dos velocidades",
+  "text": "Europa cierra el año en racha y el IBEX gana un 13 %. En Wall Street pesan los tipos y la ley de chips. Poco volumen: hoy, mejor brindar que operar."
  },
  "meme": {
-  "top": "El IBEX: ocho subidas seguidas",
-  "bottom": "Las uvas: «a ver si llegas a doce»",
-  "tag": "meme del día",
+  "top": "El IBEX en 2026: +13 %",
+  "bottom": "Las uvas de esta noche: «sin presión, eh»",
+  "tag": "meme de Nochevieja",
   "mood": "a"
  },
  "meme2": {
-  "top": "Bono de EE. UU. al 5 %",
-  "bottom": "Las tecnológicas: «¿quién ha invitado a este?»",
-  "tag": "aguafiestas",
+  "top": "Propósito de 2027",
+  "bottom": "Poner el stop antes de comprar",
+  "tag": "esta vez sí",
   "mood": "a"
  },
  "ticks": [
   {
    "n": "IBEX 35",
-   "v": "19.551,8",
-   "c": 0.07
+   "v": "19.568,1",
+   "c": 0.08
   },
   {
    "n": "DAX",
-   "v": "26.493",
-   "c": 0.15
+   "v": "26.585,1",
+   "c": 0.35
   },
   {
    "n": "Euro Stoxx 50",
-   "v": "6.297,1",
-   "c": 0.1
+   "v": "6.311",
+   "c": 0.23
   },
   {
    "n": "CAC 40",
-   "v": "8.396,1",
-   "c": -0.06
+   "v": "8.405",
+   "c": 0.11
   },
   {
    "n": "S&P 500",
-   "v": "7.393,4",
-   "c": -0.34
+   "v": "7.331,4",
+   "c": -0.84
   },
   {
    "n": "Nasdaq",
-   "v": "24.936,3",
-   "c": -0.61
+   "v": "24.729,8",
+   "c": -0.83
   },
   {
    "n": "Dow Jones",
-   "v": "50.455,9",
-   "c": -0.05
+   "v": "49.962,5",
+   "c": -0.99
   }
  ],
- "ticksNote": "Cierres del martes 29. Futuros: sin dato fiable a esta hora.",
+ "ticksNote": "Cierres del miércoles 30. El DAX ya cerró su año (Fráncfort no abre hoy). Futuros: sin dato fiable a esta hora.",
  "today": [
-  "<b>El IBEX encadena ocho subidas seguidas</b>, su mejor racha en un año (+0,07 %, 19.551,8), y gana cerca de un 13 % en 2026 a falta de dos sesiones.",
-  "<b>Wall Street, a la baja:</b> el S&P 500 −0,34 % y el Nasdaq −0,61 %, con los chips (Micron −4,54 %) y el bono a 10 años por encima del 5 %. El S&P 500 sube un 8 % en el año.",
-  "<b>Cuba rompe relaciones diplomáticas con EE. UU.</b> tras los ataques del lunes; por ahora no hay represalias militares y el mercado reacciona con calma.",
-  "<b>Trump deja que la ley de chips a China entre en vigor sin su firma.</b> El petróleo encadena cuatro días de caídas.",
-  "<b>Mañana, jueves 31, sesión reducida en Madrid</b> (hasta las 14:00) y el viernes 1, Año Nuevo, mercados cerrados (no habrá parte)."
+  "<b>HOY, último día del año: sesión reducida en Madrid</b> (hasta las 14:00). Fráncfort y Milán no abren. <b>Mañana, 1 de enero, no hay mercado ni parte</b>; volvemos el lunes 4.",
+  "<b>El IBEX encadena nueve subidas seguidas</b> (+0,08 %, 19.568,1) y gana un 13 % en 2026 a falta de la sesión de hoy. El DAX cierra su año con un +8,55 %.",
+  "<b>Wall Street cae por tercer día:</b> S&P 500 −0,84 %, Dow −0,99 % (por debajo de 50.000) y Nasdaq −0,83 %. Las actas de la Fed apuntan a más subidas de tipos. El S&P 500 gana un 7,1 % en el año.",
+  "<b>La ciberseguridad, al alza</b> tras el robo de código de IA a Google; los chips, a la baja antes de que entre en vigor la ley de exportaciones a China.",
+  "<b>¡Feliz año nuevo a todo el grupo!</b> Gracias por leer el parte cada mañana."
  ],
- "quote": "Cerrar el año en positivo es bueno; cerrarlo con un plan para el siguiente, mejor.",
+ "quote": "Un año se mide en doce meses, no en doce campanadas. ¡Feliz 2027!",
  "stocks": [
   {
-   "n": "Grifols",
+   "n": "IAG",
    "m": "es",
    "c": "ES",
    "tag": "Lidera el IBEX",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "La que más subió del IBEX el martes (+1,7 %), con Solaria y Repsol también entre las mejores, en la octava subida seguida del índice.",
+   "why": "Junto con Grifols, lideró las subidas del IBEX el miércoles, con el Brent bajando hasta los 87 dólares: combustible más barato para las aerolíneas.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Cierra el año con buena analítica."
+   "quip": "Despega con el crudo a la baja."
   },
   {
-   "n": "Solaria",
+   "n": "Grifols",
    "m": "es",
    "c": "ES",
-   "tag": "Entre las mejores",
+   "tag": "Repite al frente",
    "p": "—",
    "v15": "wait",
    "v1m": "wait",
-   "why": "Segunda mejor del IBEX el martes, en una sesión plana y con poco volumen.",
+   "why": "Vuelve a estar entre las mejores del IBEX por segundo día seguido, en la novena subida consecutiva del índice.",
    "lvl": "—",
    "ev": "—",
-   "quip": "Sol de invierno, pero sol."
+   "quip": "Dos de dos: racha de fin de año."
   },
   {
-   "n": "Micron",
+   "n": "CrowdStrike",
    "m": "us",
    "c": "US",
-   "tag": "Arrastra a los chips",
+   "tag": "La ciberseguridad sube",
+   "p": "—",
+   "v15": "wait",
+   "v1m": "in",
+   "why": "Las empresas de ciberseguridad subieron con fuerza el miércoles (CrowdStrike +3,41 %, Okta +4,8 %) después de que Google revelara el robo de código de sus modelos de IA, en un día de caídas generales.",
+   "lvl": "—",
+   "ev": "—",
+   "quip": "Cuando roban a Google, los vigilantes cobran."
+  },
+  {
+   "n": "Nvidia",
+   "m": "us",
+   "c": "US",
+   "tag": "Ley de chips el 1 de enero",
    "p": "—",
    "v15": "no",
    "v1m": "wait",
-   "why": "Cayó un 4,54 % el martes y lideró las caídas de los chips, por la ley que limita sus exportaciones a China (Trump la deja entrar en vigor sin su firma) y por la competencia de un rival chino en memoria.",
+   "why": "Cayó un 2,5 % el miércoles, con los chips presionados antes de que entre en vigor la ley que endurece las exportaciones a China.",
    "lvl": "Esperar a ver suelo",
    "ev": "—",
-   "quip": "La memoria del mercado es corta… y la de Micron, cara."
-  },
-  {
-   "n": "Alphabet",
-   "m": "us",
-   "c": "US",
-   "tag": "Pesan las grandes tecnológicas",
-   "p": "—",
-   "v15": "wait",
-   "v1m": "wait",
-   "why": "Bajó un 1,59 % el martes, entre las tecnológicas que más pesaron, con el bono a 10 años de EE. UU. por encima del 5 %.",
-   "lvl": "—",
-   "ev": "—",
-   "quip": "Ni buscándolo encuentra el verde."
+   "quip": "Brindis de fin de año… sin chips."
   }
  ],
  "events": [
@@ -186,6 +186,6 @@
   }
  ],
  "earnings": [],
- "earningsNote": "Última semana del año: no hay resultados de grandes empresas confirmados hasta enero.",
+ "earningsNote": "No hay resultados de grandes empresas hasta enero.",
  "stocksNote": "Sin resultados de grandes empresas hasta enero: el radar recoge valores de España y EE. UU. con un motivo concreto hoy. Sin precios: no hay dato fiable a esta hora."
 }
